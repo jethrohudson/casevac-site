@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CASEVAC: Nearest Trauma Center</title>
-  <meta name="description" content="CASEVAC is a US-only iPhone and iPad app for executive protection teams. It finds the nearest trauma center, routes the team, and keeps life-safety tools free.">
+  <meta name="description" content="CASEVAC is a US-only iPhone and iPad app for executive protection teams. It finds the nearest trauma center, routes the team, helps request air medical, and keeps life-safety tools free.">
   <meta name="author" content="Casevac Systems, LLC">
   <meta name="theme-color" content="#090b0e">
   <meta property="og:title" content="CASEVAC: Nearest Trauma Center">
@@ -29,6 +29,7 @@
       </a>
       <nav class="nav-desktop" aria-label="Primary">
           <a href="index.html#features">Features</a>
+          <a href="index.html#air">Air support</a>
           <a href="index.html#pro">Free vs Pro</a>
           <a href="teams.html">Team pricing</a>
           <a href="privacy.html">Privacy</a>
@@ -39,6 +40,7 @@
         <summary class="nav-toggle">Menu</summary>
         <nav class="nav-menu" aria-label="Primary">
           <a href="index.html#features">Features</a>
+          <a href="index.html#air">Air support</a>
           <a href="index.html#pro">Free vs Pro</a>
           <a href="teams.html">Team pricing</a>
           <a href="privacy.html">Privacy</a>
@@ -94,6 +96,10 @@
             <p>FAA-registered heliports show on the map for free. Nothing is presented as certified safe. Pro adds OpenStreetMap candidate landing zones (labeled unverified), team LZs you mark yourself, DDM/MGRS coordinates, and Share LZ.</p>
           </article>
           <article class="feature">
+            <h3>Request Air Medical <span class="tag">Pro</span></h3>
+            <p>One screen for getting a helicopter involved: Call 911 first at the top, then the nearest air medical programs with tap-to-call numbers, a pre-filled request script, a landing zone card, your team’s own air contacts, and hospitals with a helipad on file. Works offline. <a href="#air">How air support works</a>.</p>
+          </article>
+          <article class="feature">
             <h3>ER handoff and MIST</h3>
             <p>An offline MIST report and 9-line MEDEVAC template, prefilled from what the phone already knows. Pro adds Face ID–locked principal medical profiles and a one-page ER handoff PDF — allergies first, then meds, blood type, conditions, devices, DNR, physicians, and contacts. User-entered information, not a medical record.</p>
           </article>
@@ -108,6 +114,49 @@
           <article class="feature">
             <h3>Red night mode <span class="tag">Pro</span></h3>
             <p>A red-on-black display over the app’s own views, so a night advance doesn’t blow your night vision. System chrome (status bar, share sheet, keyboard) isn’t tinted.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="air" aria-labelledby="air-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="air-title">Air support</h2>
+          <p class="section-lead">Request Air Medical is a CASEVAC Pro screen built for the moment a ground route is too slow. It puts the right numbers, your position, and a landing zone in front of you. It doesn’t dispatch aircraft, and it sends nothing on its own.</p>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <h3>Call 911 first</h3>
+            <p>A big red Call 911 button sits at the top of the screen, with the same confirm step as the main one. 911 dispatch decides whether a helicopter is sent and can often launch it for you. The numbers below it are for when 911 or your medical lead tells you to call, or when you’re the one authorized to request a flight.</p>
+          </article>
+          <article class="feature">
+            <h3>Nearest air medical programs</h3>
+            <p>An offline directory of 138 U.S. air medical program listings, ranked by distance from your GPS to each program’s nearest base city. Each row has a tap-to-call button, the operator, the base city, the date the number was verified, and a link to the operator’s own page. Programs that take requests only from agencies or hospitals are tagged. Browse all programs by state or search by name, city, or number.</p>
+          </article>
+          <article class="feature">
+            <h3>Pre-filled request script</h3>
+            <p>Your callsign, GPS position with accuracy, MGRS, the landing zone details, MIST from the MIST / 9-line sheet, and up to three nearby helipad hospitals, ready to read to the dispatcher or flight crew. Copy it (clears from the clipboard after 45 seconds) or share it. A street address is added only if you tap Add nearest address.</p>
+          </article>
+          <article class="feature">
+            <h3>Landing zone card</h3>
+            <p>Set the LZ on a map or with a crosshair; it defaults to your position. General size guidance (100 × 100 ft by day, 150 × 150 ft at night), surface, wind, and marking, plus a hazards checklist for wires, poles and towers, slope, loose debris, vehicles, trees, and people or animals. A hazard you haven’t checked is never reported as clear. The flight crew has final say.</p>
+          </article>
+          <article class="feature">
+            <h3>Team air contacts</h3>
+            <p>The team lead can add up to 40 air numbers, such as a base, a charter operator, or a hospital flight desk, and everyone on the team gets them with tap-to-call. Only the lead can change them. They sync through the team’s iCloud in encrypted fields and stay readable offline from an encrypted copy on each phone.</p>
+          </article>
+          <article class="feature">
+            <h3>Helipads, flight time, flight weather</h3>
+            <p>The three nearest hospitals with a helipad on file (from FAA and HIFLD data), with distance and an estimated flight time next to the drive time. Pro also shows flight weather at LZs and helipads: nearest METAR / TAF, ceiling, visibility, wind, and flight category. A helipad on file doesn’t mean a helicopter can land there right now.</p>
+          </article>
+          <article class="feature">
+            <h3>Numbers that stay current</h3>
+            <p>The directory ships inside the app, so it works with no signal. Once a day at most, the app checks for a newer copy. It installs only a digitally signed file that passes validation of every phone number, and an older file never replaces a newer one. You can also tap Check for updated numbers.</p>
+          </article>
+          <article class="feature">
+            <h3>What it isn’t</h3>
+            <p>Not a dispatch or availability service. Nothing in the app shows that an aircraft is free or on its way. Distances are to the base city’s center, not the helipad. Numbers come from each operator’s public page and can change, so the verified date is always shown.</p>
           </article>
         </div>
       </div>
@@ -145,11 +194,13 @@
           <article class="plan plan--pro">
             <header>
               <h3>CASEVAC Pro</h3>
-              <p class="price">See App Store</p>
-              <p>Monthly or Yearly, each with a 1-week free trial when Apple offers one to that Apple ID. Prices and taxes are set in the App Store and shown in the app at purchase. Subscriptions auto-renew until canceled in Settings. Buying for a detail or agency? See <a href="teams.html">Team pricing</a>.</p>
+              <p class="price">$9.99 / month or $79.99 / year</p>
+              <p>Both plans start with a 1-week free trial when Apple offers one to that Apple ID. Yearly works out to about 33% less than 12 months of Monthly. U.S. prices; local prices and taxes are set by the App Store and shown in the app before you buy. Subscriptions auto-renew until canceled in Settings. Buying for a detail or agency? See <a href="teams.html">Team pricing</a>.</p>
             </header>
             <ul>
               <li>Everything in Free</li>
+              <li>Request Air Medical: nearest air medical programs with tap-to-call, a request script, a landing zone card, and helipad hospitals</li>
+              <li>Team air contacts shared by the lead</li>
               <li>Live team location, SOS, and a lead-set rally point — up to 5 teams</li>
               <li>Team map overlays, including motorcade routes and GeoJSON / KML import</li>
               <li>Full LZ toolkit: candidate LZs, team LZs, DDM / MGRS, Share LZ</li>
@@ -191,6 +242,10 @@
             <h3>Teams use your iCloud, not ours</h3>
             <p>Team location and overlays live in a private iCloud share created by the team lead. Only people that person invites can join. Coordinates are stored in CloudKit encrypted fields. We cannot see your team’s iCloud data. On duty shares your position with the active team only.</p>
           </article>
+          <article class="p-card">
+            <h3>Lock it. Erase it.</h3>
+            <p>An app lock with Face ID or your passcode is on by default after a short time away. Settings › Privacy › Erase all my data removes your notes, LZs, packs, photos, principal profiles, landing zone card, team air contacts, caches, and team membership in two steps.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -222,12 +277,16 @@
             <p>Hospitals, trauma levels, heliports, saved LZs, MGRS coordinates, and the MIST card work with no signal. The nearest list falls back to straight-line distance and is labeled Offline. Live drive times, routes, weather, and team updates need a connection. Pro can pre-download offline region packs.</p>
           </details>
           <details>
+            <summary>Can CASEVAC call a helicopter for me?</summary>
+            <p>No. Call 911 first; 911 dispatch decides whether air medical is sent. Request Air Medical (Pro) gives you the nearest programs’ numbers, a script with your position and MIST, and a landing zone card, so the call goes faster when you do make it. Most programs take requests only from 911, EMS, or hospitals. The app doesn’t dispatch aircraft or show availability, and it sends nothing unless you copy or share it.</p>
+          </details>
+          <details>
             <summary>Is the landing-zone layer certified?</summary>
             <p>No. Nothing in the LZ layer is presented as certified safe. FAA heliports come from public FAA data. Candidate LZs are unverified open areas from OpenStreetMap. Team LZs are sites you mark. The flight crew always has final authority over whether and where to land.</p>
           </details>
           <details>
             <summary>How do subscriptions work?</summary>
-            <p>CASEVAC Pro is an auto-renewing subscription, Monthly or Yearly. The price is shown in the App Store and in the app at the time of purchase — see the App Store for current pricing. The Yearly plan is set up with a 7-day free trial when Apple offers one to that Apple ID. Payment is charged to your Apple ID. Cancel at least 24 hours before the period ends in iPhone Settings › Subscriptions. Apple handles refunds.</p>
+            <p>CASEVAC Pro is an auto-renewing subscription: $9.99 a month or $79.99 a year in the U.S. Both plans start with a 1-week free trial when Apple offers one to that Apple ID. The price in your country is shown in the App Store and in the app before you buy. Payment is charged to your Apple ID. Cancel at least 24 hours before the period ends in iPhone Settings › Subscriptions. Apple handles refunds.</p>
           </details>
           <details>
             <summary>Does it run on iPad?</summary>
@@ -255,6 +314,7 @@
         <h2>Product</h2>
         <ul>
           <li><a href="index.html#features">Features</a></li>
+          <li><a href="index.html#air">Air support</a></li>
           <li><a href="index.html#pro">Free vs Pro</a></li>
           <li><a href="teams.html">Team pricing</a></li>
           <li><a href="index.html#privacy">Privacy first</a></li>
@@ -271,7 +331,7 @@
       </div>
     </div>
     <div class="wrap legal-line">
-      <p>CASEVAC is not a substitute for calling 911, for emergency medical services, or for the judgment of trained medical professionals. Landing-zone information is not certified. Hospital and heliport data come from public sources and can be incomplete or out of date. Always verify when time allows.</p>
+      <p>CASEVAC is not a substitute for calling 911, for emergency medical services, or for the judgment of trained medical professionals. Landing-zone information is not certified. Request Air Medical is not a dispatch or availability service. Hospital, heliport, and air medical data come from public sources and can be incomplete or out of date. Always verify when time allows.</p>
       <p>© 2026 Casevac Systems, LLC. CASEVAC: Nearest Trauma Center. App Store is a trademark of Apple Inc. Barlow font by Jeremy Tribby, SIL OFL 1.1.</p>
     </div>
   </footer>

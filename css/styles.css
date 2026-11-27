@@ -151,6 +151,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 }
 .nav-menu a,
 .nav-desktop a {
+  white-space: nowrap;
   color: var(--ink-dim);
   text-decoration: none;
   font-family: var(--font-display);
@@ -164,7 +165,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .nav-menu a[aria-current="page"],
 .nav-desktop a[aria-current="page"] { color: var(--cyan); }
 
-@media (max-width: 720px) {
+@media (max-width: 960px) {
   .nav-desktop { display: none; }
   .nav-toggle {
     display: block;

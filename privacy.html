@@ -22,6 +22,7 @@
       </a>
       <nav class="nav-desktop" aria-label="Primary">
           <a href="index.html#features">Features</a>
+          <a href="index.html#air">Air support</a>
           <a href="index.html#pro">Free vs Pro</a>
           <a href="teams.html">Team pricing</a>
           <a href="privacy.html" aria-current="page">Privacy</a>
@@ -32,6 +33,7 @@
         <summary class="nav-toggle">Menu</summary>
         <nav class="nav-menu" aria-label="Primary">
           <a href="index.html#features">Features</a>
+          <a href="index.html#air">Air support</a>
           <a href="index.html#pro">Free vs Pro</a>
           <a href="teams.html">Team pricing</a>
           <a href="privacy.html" aria-current="page">Privacy</a>
@@ -50,7 +52,7 @@
       </div>
     </header>
     <article class="legal wrap">
-      <p class="updated">Effective date: November 12, 2026</p>
+      <p class="updated">Effective date: November 27, 2026</p>
       <div class="lede-box">
         <p>CASEVAC: Nearest Trauma Center (“CASEVAC” or “the app”) is made by Casevac Systems, LLC, a Texas limited liability company (“we”, “us”). This policy explains what the app does with your information.</p>
         <p><strong>The short version:</strong> CASEVAC has no account, no analytics, no advertising, and no tracking, and we run no server that receives your data. Your notes, photos, and principal profiles stay encrypted on your iPhone. Your location goes only to the services that need it to give you an answer (Apple Maps, Apple Weather, aviationweather.gov, and, when candidate landing zones load, OpenStreetMap), and to your own team through iCloud when you choose to go On duty.</p>
@@ -68,12 +70,12 @@
       </ul>
       <p>Where it goes:</p>
       <ul>
-        <li><strong>Apple Maps (MapKit):</strong> your current location and the destination are sent to Apple to calculate drive times and routes, and the map itself comes from Apple. Place searches you type in the advance tools also go to Apple. Apple’s Privacy Policy applies: <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a>.</li>
+        <li><strong>Apple Maps (MapKit):</strong> your current location and the destination are sent to Apple to calculate drive times and routes, and the map itself comes from Apple. Place searches you type in the advance tools also go to Apple. On the Request Air Medical screen (Pro), your position is sent to Apple to look up the nearest street address only if you tap Add nearest address; the address is kept only on that screen. Apple’s Privacy Policy applies: <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a>.</li>
         <li><strong>Apple Weather (WeatherKit):</strong> your approximate location is sent to Apple to get current conditions for the map’s weather chip.</li>
         <li><strong>aviationweather.gov (U.S. National Weather Service / NOAA):</strong> a small bounding box around your approximate location is sent to find the nearest airport weather report (METAR). The same is done for a landing zone or hospital helipad when you open flight weather (a Pro feature). Results are cached on the phone.</li>
         <li><strong>OpenStreetMap Overpass servers (Pro candidate landing zones):</strong> when the LZ map layer is on, candidate landing zones load and refresh as you move. Only the search center, rounded to about 1 kilometer, and the search radius are sent to public Overpass servers (overpass-api.de and community mirrors) to find open areas that might work as helicopter landing zones. These are labeled unverified. FAA-registered heliports and team LZs you have marked stay on the device and do not require this request.</li>
         <li><strong>Navigation apps:</strong> when you tap GO, the destination is handed to Apple Maps, Google Maps, or Waze, whichever you choose. That app’s own privacy policy then applies.</li>
-        <li><strong>Things you choose to share:</strong> Share ETA, Copy location, Share LZ, and similar buttons put your coordinates into a message only when you tap them. You pick who receives it. Copied coordinates and call-ahead text leave the clipboard after 45 seconds.</li>
+        <li><strong>Things you choose to share:</strong> Share ETA, Copy location, Share LZ, the air medical request script, the landing zone card, and similar buttons put your coordinates into a message only when you tap them. You pick who receives it. Copied coordinates and call-ahead text leave the clipboard after 45 seconds.</li>
       </ul>
       <p>These services see your request and your device’s internet (IP) address, as any web service does. We do not receive any of it.</p>
 
@@ -96,6 +98,7 @@
         <li><strong>While you are On duty only:</strong> your coordinates, heading, and speed. These are stored in CloudKit encrypted fields (<code>CKRecord.encryptedValues</code>). Apple encrypts these on the device with keys kept in iCloud Keychain. For what Apple can and cannot read, see Apple’s CloudKit documentation. Your coordinates are removed from the shared record when you go off duty. On duty turns itself off when your shift length ends (default 12 hours, configurable).</li>
         <li><strong>Rally point:</strong> a name and location set by the team lead, stored in encrypted fields and visible to the team.</li>
         <li><strong>Overlays:</strong> pins, lines, circles, and motorcade routes any Pro teammate draws or imports. Geometry is stored in an encrypted field. After the first sync they also stay readable offline from a Data-Protection file on the phone.</li>
+        <li><strong>Team air contacts:</strong> names, phone numbers, and notes the team lead adds for air medical (Pro). Only the lead can change them. They are stored in CloudKit encrypted fields and kept on each teammate’s phone in an AES-256-GCM file, excluded from backups, so they can be read offline.</li>
       </ul>
       <p>You can be in up to five teams on one iPhone. Location is shared with the <strong>active</strong> team only. An SOS, once you hold to confirm it, is sent to every team you are in, with your position, until you cancel. Incoming SOS notifications on a locked screen say only “TEAM SOS – A teammate needs help”; names and positions are inside the app. Team alerts use Apple Push Notifications. Real-time updates typically take seconds, not instantly, and iOS can delay or drop silent pushes.</p>
       <p><strong>Leaving a team</strong> deletes your member record. If you created the team, ending it deletes the whole zone for everyone. People removed from the share have their member records deleted by the creator’s phone. Your team profile is also kept on your iPhone in the Keychain.</p>
@@ -110,8 +113,8 @@
       <p>If you create the <strong>ER handoff PDF</strong> (Pro), it is made on your iPhone after a fresh Face ID or passcode check, and is deleted from the iPhone when you close the preview. If you share or print it, you decide who receives it. You are responsible for having the principal’s permission to record and share their medical information. This is user-entered information, not a medical record.</p>
       <p>If the device has no passcode, the app will not store principal profiles.</p>
 
-      <h2>6. Hospital and heliport data updates</h2>
-      <p>The app ships with public hospital, trauma-center, and heliport data. Once a day at most, it may download updated public data files from a GitHub Pages website (operated by GitHub, Inc.). <strong>These requests contain no location or personal information.</strong> Only standard internet information, such as your IP address, is seen by GitHub. See GitHub’s Privacy Statement: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement</a>.</p>
+      <h2>6. Hospital, heliport, and air medical data updates</h2>
+      <p>The app ships with public hospital, trauma-center, and heliport data, and a directory of air medical program phone numbers taken from operators’ public pages. Once a day at most (or when you tap Check for updated numbers), it may download updated public data files from a GitHub Pages website (operated by GitHub, Inc.). <strong>These requests contain no location or personal information.</strong> Only standard internet information, such as your IP address, is seen by GitHub. See GitHub’s Privacy Statement: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement</a>.</p>
 
       <h2>7. Purchases</h2>
       <p>CASEVAC Pro subscriptions are sold and processed by <strong>Apple</strong> through your Apple ID. We never see your name, payment card, or Apple ID. The app only checks with Apple, on your device, whether you have an active subscription.</p>
@@ -165,6 +168,7 @@
         <h2>Product</h2>
         <ul>
           <li><a href="index.html#features">Features</a></li>
+          <li><a href="index.html#air">Air support</a></li>
           <li><a href="index.html#pro">Free vs Pro</a></li>
           <li><a href="teams.html">Team pricing</a></li>
           <li><a href="index.html#privacy">Privacy first</a></li>
@@ -181,7 +185,7 @@
       </div>
     </div>
     <div class="wrap legal-line">
-      <p>CASEVAC is not a substitute for calling 911, for emergency medical services, or for the judgment of trained medical professionals. Landing-zone information is not certified. Hospital and heliport data come from public sources and can be incomplete or out of date. Always verify when time allows.</p>
+      <p>CASEVAC is not a substitute for calling 911, for emergency medical services, or for the judgment of trained medical professionals. Landing-zone information is not certified. Request Air Medical is not a dispatch or availability service. Hospital, heliport, and air medical data come from public sources and can be incomplete or out of date. Always verify when time allows.</p>
       <p>© 2026 Casevac Systems, LLC. CASEVAC: Nearest Trauma Center. App Store is a trademark of Apple Inc. Barlow font by Jeremy Tribby, SIL OFL 1.1.</p>
     </div>
   </footer>
