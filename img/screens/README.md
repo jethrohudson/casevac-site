@@ -1,6 +1,6 @@
 # App screenshots
 
-These six images are shown in the “In the app” section of the home page, inside a CSS iPhone frame.
+The home-page “In the app” gallery shows the first four of these images, inside a CSS iPhone frame. The last two are kept here so they can be swapped in later.
 
 When real simulator or device screenshots are ready, replace the files in this folder. Keep the same filenames (both the `.webp` and the `.png` for each screen):
 
