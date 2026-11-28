@@ -696,14 +696,139 @@ section { padding: var(--space-6) 0; }
   font-weight: 600;
 }
 
+
+/* Visually hidden labels */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Ready for the App Store badge when the app ships. Not used yet. */
+.store-badge {
+  display: inline-block;
+  line-height: 0;
+}
+.store-badge img {
+  height: 3.4rem;
+  width: auto;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--line);
+}
+.btn-secondary:hover,
+.btn-secondary:focus-visible {
+  border-color: var(--cyan);
+  color: var(--cyan);
+  background: transparent;
+}
+
+.notify-form { margin: 0; width: 100%; max-width: 28rem; }
+.notify-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  align-items: stretch;
+  width: 100%;
+}
+.notify-row input[type="email"] {
+  flex: 1 1 11rem;
+  min-width: 0;
+  min-height: 2.75rem;
+  padding: 0.45rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg-2);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.3;
+}
+.notify-row input[type="email"]::placeholder { color: var(--ink-mute); }
+.notify-row input[type="email"]:focus {
+  outline: 2px solid var(--cyan);
+  outline-offset: 2px;
+  border-color: transparent;
+}
+.notify-row .btn { flex: 0 1 auto; white-space: nowrap; }
+.notify-note {
+  margin: 0.55rem 0 0;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--ink-mute);
+  max-width: 28rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.notify-note a { color: var(--ink-dim); }
+.notify-note a:hover { color: var(--cyan); }
+
+#built {
+  padding: 2.25rem 0 2.75rem;
+}
+#built h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(1.5rem, 3vw, 1.85rem);
+  line-height: 1.15;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin: 0;
+  max-width: 28rem;
+}
+#built p {
+  margin: 0.7rem 0 0;
+  max-width: 36rem;
+  color: var(--ink-dim);
+}
+
+.notify-band {
+  padding: 2.5rem 0;
+  border-top: 1px solid var(--line);
+  background: var(--bg-2);
+}
+.notify-band h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.25rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin: 0 0 0.45rem;
+}
+.notify-band > .wrap > p {
+  margin: 0 0 1rem;
+  max-width: 36rem;
+  color: var(--ink-dim);
+}
+.notify-band .notify-form { max-width: 32rem; }
+.notify-band .notify-row { max-width: 32rem; }
+.notify-band input[type="email"] { background: var(--bg); }
+
+@media (min-width: 1040px) {
+  #built { padding: 2.5rem 0 3rem; }
+}
+
 @media (max-width: 720px) {
   :root { --gutter: 1.25rem; --space-6: 3.75rem; }
   .hero { padding: 3.25rem 0 1.875rem; }
   .page-hero { padding: 3rem 0 0; }
+  .notify-row input[type="email"],
+  .notify-row .btn { flex: 1 1 100%; width: 100%; }
 }
 
 @media print {
-  .site-header, .site-footer, .skip, .hero-actions { display: none !important; }
+  .site-header, .site-footer, .skip, .hero-actions, .notify-band, .notify-form { display: none !important; }
   body { background: #fff; color: #111; }
   .legal p, .legal li, .legal td { color: #111; }
   a { color: inherit; }

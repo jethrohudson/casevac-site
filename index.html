@@ -7,14 +7,25 @@
   <meta name="description" content="CASEVAC is a US-only iPhone and iPad app for teams that move people through risk, built first for executive protection. It finds the nearest trauma center, routes the team, helps request air medical, and keeps the nearest ER and Call 911 free.">
   <meta name="author" content="Casevac Systems, LLC">
   <meta name="theme-color" content="#090b0e">
+  <meta property="og:site_name" content="CASEVAC">
+  <meta property="og:type" content="website">
   <meta property="og:title" content="CASEVAC: For teams that move people through risk">
   <meta property="og:description" content="When someone gets hurt, get the team to the right trauma center. Built first for executive protection, and for security, event medical, tactical, search-and-rescue, and travel safety teams. United States only.">
-  <meta property="og:image" content="img/app-icon.png">
-  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://casevac.app/">
+  <meta property="og:image" content="https://casevac.app/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="CASEVAC logo and the tagline For teams that move people through risk, beside an iPhone showing the nearest ER screen.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CASEVAC: For teams that move people through risk">
+  <meta name="twitter:description" content="When someone gets hurt, get the team to the right trauma center. Built first for executive protection, and for security, event medical, tactical, search-and-rescue, and travel safety teams. United States only.">
+  <meta name="twitter:image" content="https://casevac.app/img/og-image.png">
+  <meta name="twitter:image:alt" content="CASEVAC logo and the tagline For teams that move people through risk, beside an iPhone showing the nearest ER screen.">
   <link rel="icon" href="img/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="img/favicon-32.png" sizes="32x32">
-  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261127-gap">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="css/styles.css?v=20261127-launch">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","name":"Casevac Systems, LLC","url":"https://casevac.app/","email":"support@casevac.app","address":{"@type":"PostalAddress","streetAddress":"4245 N Central Expy, Ste 492","addressLocality":"Dallas","addressRegion":"TX","postalCode":"75205-4231","addressCountry":"US"}}
   </script>
@@ -61,6 +72,20 @@
           <div class="hero-actions">
             <span class="badge">Coming soon to the App Store</span>
             <a class="btn btn-primary" href="#features">See what it does</a>
+            <!-- When the app is on the App Store, swap the “Coming soon” badge
+                 and the notify form for a store badge using the store-badge class, e.g.:
+            <a class="store-badge" href="https://apps.apple.com/app/idXXXXXXXX">
+              <img src="img/app-store-badge.svg" width="160" height="54" alt="Download on the App Store">
+            </a>
+            -->
+            <form class="notify-form" action="mailto:support@casevac.app?subject=Notify%20me%20at%20launch" method="get">
+              <label class="visually-hidden" for="notify-email-hero">Email address</label>
+              <div class="notify-row">
+                <input type="email" id="notify-email-hero" name="email" autocomplete="email" spellcheck="false" required placeholder="Your email" inputmode="email">
+                <button type="submit" class="btn btn-secondary">Get notified at launch</button>
+              </div>
+              <p class="notify-note">Opens a message to <a href="mailto:support@casevac.app?subject=Notify%20me%20at%20launch">support@casevac.app</a>. This site does not collect or store your email.</p>
+            </form>
           </div>
         </div>
         <div class="hero-mark">
@@ -157,6 +182,13 @@
             <p>You have your own dispatch systems, and CASEVAC doesn’t replace them. It can still serve as a quick hospital and heliport reference.</p>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section id="built" aria-labelledby="built-title">
+      <div class="wrap">
+        <h2 id="built-title">Built by an executive protection professional</h2>
+        <p>CASEVAC was designed from real field experience moving principals through risk. It is built for the conditions of a working detail: the nearest trauma center, the route, and the landing zone should be clear before they’re needed.</p>
       </div>
     </section>
 
@@ -393,6 +425,20 @@
     </aside>
   </main>
 
+    <section class="notify-band" id="notify" aria-labelledby="notify-title">
+    <div class="wrap">
+      <h2 id="notify-title">Get notified at launch</h2>
+      <p>Leave your email and we’ll tell you when CASEVAC is on the App Store. This opens a message to us; this site does not collect or store your address.</p>
+      <form class="notify-form" action="mailto:support@casevac.app?subject=Notify%20me%20at%20launch" method="get">
+        <label class="visually-hidden" for="notify-email-footer">Email address</label>
+        <div class="notify-row">
+          <input type="email" id="notify-email-footer" name="email" autocomplete="email" spellcheck="false" required placeholder="Your email" inputmode="email">
+          <button type="submit" class="btn btn-secondary">Get notified at launch</button>
+        </div>
+        <p class="notify-note">Or <a href="mailto:support@casevac.app?subject=Notify%20me%20at%20launch">email support@casevac.app</a>.</p>
+      </form>
+    </div>
+  </section>
   <footer class="site-footer">
     <div class="wrap foot-grid">
       <div>
@@ -425,5 +471,6 @@
       <p>© 2026 Casevac Systems, LLC. CASEVAC: Nearest Trauma Center. App Store is a trademark of Apple Inc. Barlow font by Jeremy Tribby, SIL OFL 1.1.</p>
     </div>
   </footer>
+  <script src="js/notify.js" defer></script>
 </body>
 </html>
