@@ -201,10 +201,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 
 /* ---------- Hero ---------- */
 .hero {
-  padding: 4.5rem 0 5rem;
+  padding: 4.5rem 0 2.5rem;
 }
 @media (min-width: 800px) {
-  .hero { padding: 6.5rem 0 7rem; }
+  .hero { padding: 6.5rem 0 3.5rem; }
 }
 
 .hero-grid {
@@ -323,7 +323,7 @@ section { padding: var(--space-6) 0; }
 
 /* App screens */
 #screens {
-  padding: 6rem 0 6.5rem;
+  padding: 3rem 0 6.5rem;
 }
 .shots {
   display: flex;
@@ -376,7 +376,7 @@ section { padding: var(--space-6) 0; }
   text-align: center;
 }
 @media (min-width: 1040px) {
-  #screens { padding: 7rem 0 7.5rem; }
+  #screens { padding: 3.5rem 0 7.5rem; }
   .shots {
     justify-content: center;
     overflow: visible;
@@ -396,27 +396,47 @@ section { padding: var(--space-6) 0; }
 
 .ipad-shot {
   margin: 2.25rem auto 0;
-  max-width: 640px;
+  max-width: 480px;
   width: 100%;
 }
 .ipad {
-  background: #050608;
-  border-radius: 1.35rem;
-  padding: 0.5rem;
+  position: relative;
+  background: #1a1c20;
+  border-radius: 2.05rem;
+  padding: 1rem;
   box-shadow:
-    0 0 0 1px #2a3038,
-    0 10px 24px rgba(0,0,0,0.38);
+    0 0 0 1px #3a3d44,
+    inset 0 1px 0 rgba(255,255,255,0.16),
+    inset 0 0 0 1px rgba(255,255,255,0.04),
+    0 12px 28px rgba(0,0,0,0.42);
+}
+/* Front camera on the landscape top bezel, like current iPad Pro. */
+.ipad::before {
+  content: "";
+  position: absolute;
+  top: calc((1rem - 0.4rem) / 2);
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 35% 32%, #4a4e56 0 12%, #1a1c20 28%, #070809 68%);
+  box-shadow:
+    0 0 0 1px #2e3138,
+    0 0 0 2px rgba(0,0,0,0.35);
+  pointer-events: none;
 }
 .ipad picture,
 .ipad img {
   display: block;
   width: 100%;
   height: auto;
-  border-radius: 0.85rem;
+  border-radius: 1.05rem; /* concentric with the 2.05rem shell minus 1rem bezel */
   background: #101318;
 }
 .ipad-shot figcaption {
-  margin: 0.7rem 0.1rem 0;
+  margin: 0.75rem 0.1rem 0;
   font-family: var(--font-display);
   font-weight: 600;
   font-size: 0.88rem;
@@ -427,7 +447,7 @@ section { padding: var(--space-6) 0; }
   text-align: center;
 }
 @media (min-width: 1040px) {
-  .ipad-shot { margin-top: 2.75rem; }
+  .ipad-shot { margin-top: 2.75rem; max-width: 480px; }
 }
 
 /* Features */
@@ -672,7 +692,7 @@ section { padding: var(--space-6) 0; }
 
 @media (max-width: 720px) {
   :root { --gutter: 1.25rem; --space-6: 3.75rem; }
-  .hero { padding: 3.25rem 0 3.75rem; }
+  .hero { padding: 3.25rem 0 1.875rem; }
   .page-hero { padding: 3rem 0 0; }
 }
 
