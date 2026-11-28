@@ -33,4 +33,4 @@ Prices: CASEVAC Pro is $9.99/month or $79.99/year (U.S.), each with a 1-week fre
 
 ## App screenshots
 
-The home page “In the app” gallery uses the files in `img/screens/`. To swap in real device shots later, replace those files (keep the same names, both `.webp` and `.png`). See `img/screens/README.md`.
+The home page hero uses the 40-second widescreen promo in `video/` (H.264 MP4, VP9 and AV1 WebM, plus poster stills). The “In the app” gallery uses the files in `img/screens/`. To swap in real device shots later, replace those files (keep the same names, both `.webp` and `.png`). See `img/screens/README.md`.
