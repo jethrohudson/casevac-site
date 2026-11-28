@@ -204,7 +204,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   padding: 4.5rem 0 2.5rem;
 }
 @media (min-width: 800px) {
-  .hero { padding: 6.5rem 0 3.5rem; }
+  .hero { padding: 6.5rem 0 2.25rem; }
 }
 
 .hero-grid {
@@ -323,7 +323,7 @@ section { padding: var(--space-6) 0; }
 
 /* App screens */
 #screens {
-  padding: 3rem 0 6.5rem;
+  padding: 2.5rem 0 2.5rem;
 }
 .shots {
   display: flex;
@@ -376,7 +376,7 @@ section { padding: var(--space-6) 0; }
   text-align: center;
 }
 @media (min-width: 1040px) {
-  #screens { padding: 3.5rem 0 7.5rem; }
+  #screens { padding: 2.25rem 0 2.25rem; }
   .shots {
     justify-content: center;
     overflow: visible;
@@ -448,6 +448,12 @@ section { padding: var(--space-6) 0; }
 }
 @media (min-width: 1040px) {
   .ipad-shot { margin-top: 2.75rem; max-width: 480px; }
+}
+
+/* Keep the handoff from the iPad caption to "Who it's for" tight, like the hero-to-screens gap. */
+#who { padding-top: 2.5rem; }
+@media (min-width: 1040px) {
+  #who { padding-top: 2.25rem; }
 }
 
 /* Features */
