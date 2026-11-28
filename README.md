@@ -30,3 +30,7 @@ Then visit http://localhost:8080
 7. **This is not legal advice.** Have a lawyer review privacy.html and terms.html before App Store submission.
 
 Prices: CASEVAC Pro is $9.99/month or $79.99/year (U.S.), each with a 1-week free trial (app build 26). Request Air Medical (build 24) is described in the Air support section of index.html.
+
+## App screenshots
+
+The home page “In the app” gallery uses the files in `img/screens/`. To swap in real device shots later, replace those files (keep the same names, both `.webp` and `.png`). See `img/screens/README.md`.
