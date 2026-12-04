@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ER entrances — OpenStreetMap data — CASEVAC</title>
+  <meta name="author" content="Casevac Systems, LLC">
+  <meta name="description" content="OpenStreetMap-derived ER entrance locations used in the CASEVAC app, published under the ODbL.">
+  <meta name="theme-color" content="#090b0e">
+  <meta property="og:site_name" content="CASEVAC">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ER entrances — OpenStreetMap data — CASEVAC">
+  <meta property="og:description" content="OpenStreetMap-derived ER entrance locations used in the CASEVAC app, published under the ODbL.">
+  <meta property="og:url" content="https://casevac.app/er-entrances.html">
+  <meta property="og:image" content="https://casevac.app/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="CASEVAC logo and the tagline For teams that move people through risk, beside an iPhone showing the nearest ER screen.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ER entrances — OpenStreetMap data — CASEVAC">
+  <meta name="twitter:description" content="OpenStreetMap-derived ER entrance locations used in the CASEVAC app, published under the ODbL.">
+  <meta name="twitter:image" content="https://casevac.app/img/og-image.png">
+  <meta name="twitter:image:alt" content="CASEVAC logo and the tagline For teams that move people through risk, beside an iPhone showing the nearest ER screen.">
+  <link rel="icon" href="img/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="img/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="css/styles.css?v=20261127-promo2">
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html">
+        <img src="img/app-icon.png" width="32" height="32" alt="">
+        <span class="brand-name">CASEVAC</span>
+      </a>
+      <nav class="nav-desktop" aria-label="Primary">
+          <a href="index.html#features">Features</a>
+          <a href="index.html#air">Air support</a>
+          <a href="index.html#pro">Free vs Pro</a>
+          <a href="teams.html">Team pricing</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+          <a href="support.html">Support</a>
+      </nav>
+      <details class="site-nav">
+        <summary class="nav-toggle">Menu</summary>
+        <nav class="nav-menu" aria-label="Primary">
+          <a href="index.html#features">Features</a>
+          <a href="index.html#air">Air support</a>
+          <a href="index.html#pro">Free vs Pro</a>
+          <a href="teams.html">Team pricing</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+          <a href="support.html">Support</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main" class="legal wrap">
+    <h1>ER entrance data</h1>
+    <p>Effective date: December 4, 2026</p>
+    <p>CASEVAC uses emergency-room entrance locations derived from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> (© OpenStreetMap contributors), licensed under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License (ODbL) 1.0</a>. A few entrances are addresses published on a hospital’s own website, geocoded with OpenStreetMap.</p>
+    <p>Under the ODbL we offer that derived database, and the method used to build it, here:</p>
+    <ul>
+      <li><a href="data/er_entrances.json"><code>er_entrances.json</code></a> — the database (snapshot date is inside the file)</li>
+      <li><a href="data/build_er_entrances.py"><code>build_er_entrances.py</code></a> — the builder and matching rules</li>
+      <li><a href="data/fetch_er_osm.sh"><code>fetch_er_osm.sh</code></a> — the Overpass query</li>
+      <li><a href="data/er_entrances_website.json"><code>er_entrances_website.json</code></a> — hospital-website addresses, each with its source URL</li>
+      <li><a href="data/ATTRIBUTION.txt"><code>ATTRIBUTION.txt</code></a> — attribution and license note</li>
+    </ul>
+    <p>You may use, share, and adapt this database under the ODbL. If you publicly use a derived database, you must also offer it under the ODbL (or a compatible license) and keep the OpenStreetMap attribution.</p>
+    <p>Entrances can be wrong or move. The app tells you the source of each drop-off and asks you to confirm on arrival and follow EMERGENCY signs. Hospitals with no entrance on file are routed to the listed hospital location.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot-grid">
+      <div>
+        <h2>CASEVAC</h2>
+        <p>A one-screen iPhone and iPad app for teams that move people through risk. Built first for executive protection, and for security, event medical, tactical and search-and-rescue, and travel safety teams. United States only. Coming soon to the App Store.</p>
+      </div>
+      <div>
+        <h2>Product</h2>
+        <ul>
+          <li><a href="index.html#features">Features</a></li>
+          <li><a href="index.html#air">Air support</a></li>
+          <li><a href="index.html#pro">Free vs Pro</a></li>
+          <li><a href="teams.html">Team pricing</a></li>
+          <li><a href="index.html#privacy">Privacy first</a></li>
+          <li><a href="support.html">Support</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+          <li><a href="er-entrances.html">ER entrance data (ODbL)</a></li>
+          <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap legal-line">
+      <p>CASEVAC is not a substitute for calling 911, for emergency medical services, or for the judgment of trained medical professionals. Landing-zone information is not certified. Request Air Medical is not a dispatch or availability service. Hospital, heliport, and air medical data come from public sources and can be incomplete or out of date. Always verify when time allows.</p>
+      <p>© 2026 Casevac Systems, LLC. CASEVAC: Nearest Trauma Center. App Store is a trademark of Apple Inc. Barlow font by Jeremy Tribby, SIL OFL 1.1.</p>
+    </div>
+  </footer>
+  <script src="js/notify.js" defer></script>
+</body>
+</html>

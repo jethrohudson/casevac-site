@@ -1,0 +1,26 @@
+{
+  "0020076104": {
+    "name": "John Peter Smith Hospital",
+    "la": 32.7275336,
+    "lo": -97.3263013,
+    "addr": "1575 S. Main Street, Fort Worth, TX 76104 (JPS Emergency Department, Patient Care Pavilion)",
+    "url": "https://www.jpshealthnet.org/locations/emergency-department",
+    "geocode": "Nominatim 2026-11-30: house address 1575 South Main Street (OSM way 1153340610)"
+  },
+  "0019976104": {
+    "name": "Texas Health Harris Methodist Hospital Fort Worth",
+    "la": 32.7348515,
+    "lo": -97.3389525,
+    "addr": "910 5th Ave., Fort Worth, TX 76104 (Emergency Department; campus map shows the Emergency Entrance on 5th Ave)",
+    "url": "https://www.texashealth.org/-/media/Project/THR/shared/Documents/PDFs/Quick-Guides/Fort-Worth-Quick-Guide.pdf",
+    "geocode": "Nominatim 2026-11-30: building with address 910 5th Avenue"
+  },
+  "0059275265": {
+    "name": "Methodist Dallas Medical Center",
+    "la": 32.7592774,
+    "lo": -96.8256287,
+    "addr": "Emergency department entrance on West Colorado Boulevard at North Bishop Avenue (1441 N. Beckley Ave, Dallas, TX 75203)",
+    "url": "https://www.methodisthealthsystem.org/methodist-dallas-medical-center/medical-services/emergency-trauma",
+    "geocode": "OpenStreetMap 2026-11-30: intersection node 81925677 shared by West Colorado Boulevard and North Bishop Avenue"
+  }
+}

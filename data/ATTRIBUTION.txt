@@ -1,0 +1,37 @@
+CASEVAC ER entrance index
+=========================
+
+This folder is a Produced Work / derived database from OpenStreetMap data.
+
+  © OpenStreetMap contributors
+  License: Open Database License (ODbL) 1.0
+  https://opendatacommons.org/licenses/odbl/1-0/
+  https://www.openstreetmap.org/copyright
+
+Contents
+--------
+  er_entrances.json
+      The database shipped in CASEVAC build 37/38. Format:
+      {"v":1,"snapshot":"YYYY-MM-DD","e":{"<hospital id>":[lat,lon,osmID],...},
+       "w":{"<hospital id>":{"la":lat,"lo":lon,"src":"...","url":"...","addr":"..."}}}
+      "e" entries are OpenStreetMap features (emergency ward entrances, named
+      emergency entrances, and emergency-department buildings on a hospital
+      campus) matched to a hospital in the app's public hospital list.
+      "w" entries are ER addresses published on a hospital's own website,
+      geocoded with OpenStreetMap Nominatim or an OSM intersection node.
+      Snapshot date is in the file (currently 2026-11-30).
+
+  build_er_entrances.py
+      The method used to build er_entrances.json (matching rules, no guessing).
+
+  fetch_er_osm.sh
+      The Overpass query used to pull the OSM features (around every
+      amenity=hospital, 450 m).
+
+  er_entrances_website.json
+      The curated hospital-website addresses that were geocoded for the "w"
+      section, each with its source URL.
+
+You may use, share, and adapt this database under the ODbL. If you publicly
+use a derived database, you must also offer it under the ODbL (or a compatible
+license) and keep this attribution.
