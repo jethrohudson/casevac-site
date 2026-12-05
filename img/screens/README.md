@@ -1,9 +1,8 @@
 # App screenshots
 
-The home-page "In the app" gallery uses finished build-40 screenshot images (device frame and caption are part of each image). Source set: `/workspace/casevac-screenshots-b40/` (iPhone 6.3-inch, Apple Watch, iPad 13-inch hero).
+The home-page "In the app" gallery shows four iPhone screens (inside a CSS iPhone frame) and one landscape iPad screen (inside a CSS iPad frame). All are bare build-40 screen renders, no captions or backgrounds, from `/workspace/casevac-shots-work/gen` (`compose.bare`).
 
-- `01-nearest-er` … `08-saved-reports` — eight iPhone screens, 720 px wide, each as `.webp` plus a `.jpg` fallback
-- `watch-01` … `watch-03` — Apple Watch screens (416 × 496)
-- `ipad-hero` — iPad, map and panel side by side (960 × 1280)
+- `01-nearest-er`, `02-routes`, `03-team-map`, `04-landing-zones` — iPhone, 800 × 1739 each
+- `07-ipad-team` — landscape iPad, team-lead side-by-side view, 2732 × 2048
 
-To replace one, export a `.webp` and a `.jpg` with the same pixel size and file name.
+To replace one, keep the same file name and pixel size, and export both the `.png` and a matching `.webp`.

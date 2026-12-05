@@ -594,9 +594,6 @@ section { padding: var(--space-6) 0; }
     flex: 0 0 230px;
     width: 230px;
   }
-  /* Outer phones sit slightly lower; captions stay on one line. */
-  .shot:nth-child(1),
-  .shot:nth-child(4) { padding-top: 1.15rem; }
 }
 
 .ipad-shot {
@@ -1039,54 +1036,7 @@ section { padding: var(--space-6) 0; }
   a { color: inherit; }
 }
 
-/* Gallery with finished screenshots (frame and caption are part of each image) */
-.shot-img { flex: 0 0 200px; width: 200px; }
-.shot-img picture,
-.shot-img img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 1.1rem;
-  background: #101318;
-}
-.screens-sub {
-  margin: 2.25rem 0 0.9rem;
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 0.95rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--ink-dim);
-  text-align: center;
-}
-.watch-row {
-  display: flex;
-  justify-content: center;
-  gap: 0.85rem;
-  flex-wrap: nowrap;
-}
-.watch-shot { margin: 0; flex: 0 0 auto; width: min(140px, 26vw); }
-.watch-shot picture,
-.watch-shot img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 1.1rem;
-  background: #000;
-  box-shadow: 0 0 0 1px #2a3038, 0 8px 20px rgba(0,0,0,0.38);
-}
-.ipad-shot { max-width: 420px; }
-.ipad-shot picture,
-.ipad-shot img { display: block; width: 100%; height: auto; border-radius: 1.1rem; }
-@media (min-width: 1040px) {
-  .shots {
-    display: grid;
-    grid-template-columns: repeat(4, 230px);
-    justify-content: center;
-    align-items: start;
-    gap: 1.35rem;
-    padding: 1rem 0 0;
-  }
-  .shot-img { width: 230px; flex: none; }
-  .watch-shot { width: 160px; }
+/* Gallery: keep every phone card the same height when a caption wraps on a narrow screen. */
+@media (max-width: 1039px) {
+  .shot figcaption { min-height: 2.6em; }
 }
