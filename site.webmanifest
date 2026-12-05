@@ -1,7 +1,7 @@
 {
   "name": "CASEVAC",
   "short_name": "CASEVAC",
-  "description": "A US-only iPhone and iPad app for teams that move people through risk, built first for executive protection.",
+  "description": "A US-only iPhone and iPad app, with an Apple Watch companion, for teams that move people through risk, built first for executive protection.",
   "start_url": "/",
   "display": "browser",
   "background_color": "#090b0e",

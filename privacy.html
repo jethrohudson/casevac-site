@@ -21,11 +21,12 @@
   <meta name="twitter:description" content="How the CASEVAC app handles location, iCloud team data, WeatherKit, and on-device notes. No tracking, no analytics, no account.">
   <meta name="twitter:image" content="https://casevac.app/img/og-image.png">
   <meta name="twitter:image:alt" content="CASEVAC logo and the tagline For teams that move people through risk, beside an iPhone showing the nearest ER screen.">
+  <link rel="canonical" href="https://casevac.app/privacy.html">
   <link rel="icon" href="img/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="img/favicon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png" sizes="180x180">
   <link rel="manifest" href="site.webmanifest">
-  <link rel="stylesheet" href="css/styles.css?v=20261127-promo2">
+  <link rel="stylesheet" href="css/styles.css?v=20261205-gallery">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -75,7 +76,8 @@
 
       <h2>1. What we collect</h2>
       <p><strong>Nothing reaches us.</strong> The app does not send any personal information, usage data, crash logs, or identifiers to us or to any server we operate. There are no third-party analytics, advertising, or tracking libraries in the app.</p>
-      <p>If you choose to share crash reports with app developers in iPhone Settings › Privacy &amp; Security › Analytics &amp; Improvements, Apple may give us anonymous crash reports. That is controlled by Apple and by you, not by the app.</p>
+      <p>If you choose to share crash reports with app developers in iPhone Settings › Privacy &amp; Security › Analytics &amp; Improvements, Apple may give us crash reports that do not identify you. That is controlled by Apple and by you, not by the app.</p>
+      <p><strong>Apple Watch:</strong> the Apple Watch app has no location access and no internet connection of its own. It keeps the last nearest-ER summary your iPhone sent it (hospital name, distance or drive time, and the hospital’s coordinates) on the watch, can place Call 911, and, with Pro, asks your iPhone to send a Team SOS. It collects nothing and sends nothing to us.</p>
 
       <h2>2. Your location</h2>
       <p>The app uses your location to find the nearest emergency rooms and trauma centers, build driving routes, find landing zones, and show the weather.</p>
@@ -86,9 +88,9 @@
       <p>Where it goes:</p>
       <ul>
         <li><strong>Apple Maps (MapKit):</strong> your current location and the destination are sent to Apple to calculate drive times and routes, and the map itself comes from Apple. To find an ER entrance, the app may send a hospital's name and area to Apple Maps. Place searches you type in the advance tools also go to Apple. On the Request Air Medical screen (Pro), your position is sent to Apple to look up the nearest street address only if you tap Add nearest address; the address is kept only on that screen. Apple’s Privacy Policy applies: <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a>.</li>
-        <li><strong>Apple Weather (WeatherKit):</strong> your approximate location is sent to Apple to get current conditions for the map’s weather chip.</li>
+        <li><strong>Apple Weather (WeatherKit):</strong> your approximate location is sent to Apple to get current conditions for the map’s weather chip. In Pro, your location rounded to about 1 kilometer is also sent to Apple Weather for the next-hour rain line under the radar timeline.</li>
         <li><strong>aviationweather.gov (U.S. National Weather Service / NOAA):</strong> a small bounding box around your approximate location is sent to find the nearest airport weather report (METAR). The same is done for a landing zone or hospital helipad when you open flight weather (a Pro feature). Results are cached on the phone.</li>
-        <li><strong>Weather radar and NWS warnings &amp; watches (Pro, only while you turn those map layers on):</strong> the radar layer downloads map images for the area on screen from the Iowa Environmental Mesonet at Iowa State University (mesonet.agron.iastate.edu), or from Vaisala Xweather if the app is set up to use it. Each request names a map tile, an area roughly 20 to 80 kilometers across. The warnings layer asks the U.S. National Weather Service (api.weather.gov) for the active alerts in the states on screen and for the outlines of the affected zones. Your GPS position is not sent for either one; whether you are inside a warning is worked out on your iPhone. Results are cached on the phone, and nothing is requested while the layers are off or the app is in the background.</li>
+        <li><strong>Weather radar and NWS warnings &amp; watches (Pro, only while you turn those map layers on):</strong> the radar layer downloads map images for the area on screen from the Iowa Environmental Mesonet at Iowa State University (mesonet.agron.iastate.edu), or from Vaisala Xweather if the app is set up to use it. Each request names a map tile, an area roughly 20 to 80 kilometers across. The warnings layer asks the U.S. National Weather Service (api.weather.gov) for the active alerts in the states on screen and for the outlines of the affected zones. Your GPS position is not sent for either one (the next-hour rain line is the one exception; see Apple Weather above); whether you are inside a warning is worked out on your iPhone. Results are cached on the phone, and nothing is requested while the layers are off or the app is in the background.</li>
         <li><strong>OpenStreetMap Overpass servers (Pro candidate landing zones):</strong> when the LZ map layer is on, candidate landing zones load and refresh as you move. Only the search center, rounded to about 1 kilometer, and the search radius are sent to public Overpass servers (overpass-api.de and community mirrors) to find open areas that might work as helicopter landing zones. These are labeled unverified. FAA-registered heliports and team LZs you have marked stay on the device and do not require this request.</li>
         <li><strong>Navigation apps:</strong> when you tap GO, the destination is handed to Apple Maps, Google Maps, or Waze, whichever you choose. That app’s own privacy policy then applies.</li>
         <li><strong>Things you choose to share:</strong> Share ETA, Copy location, Share LZ, the air medical request script, the landing zone card, and similar buttons put your coordinates into a message only when you tap them. You pick who receives it. Copied coordinates and call-ahead text leave the clipboard after 45 seconds.</li>
@@ -192,7 +194,7 @@
     <div class="wrap foot-grid">
       <div>
         <h2>CASEVAC</h2>
-        <p>A one-screen iPhone and iPad app for teams that move people through risk. Built first for executive protection, and for security, event medical, tactical and search-and-rescue, and travel safety teams. United States only. Coming soon to the App Store.</p>
+        <p>A one-screen iPhone and iPad app, with an Apple Watch companion, for teams that move people through risk. Built first for executive protection, and for security, event medical, tactical and search-and-rescue, and travel safety teams. United States only. Coming soon to the App Store.</p>
       </div>
       <div>
         <h2>Product</h2>
