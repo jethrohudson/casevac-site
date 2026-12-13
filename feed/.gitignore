@@ -1,0 +1,9 @@
+pipeline/raw/
+pipeline/trauma/report/
+pipeline/trauma/__pycache__/
+__pycache__/
+work/
+*.key
+*.pem
+*.b64
+!PUBLIC_KEY.txt

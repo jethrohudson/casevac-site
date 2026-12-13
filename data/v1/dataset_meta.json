@@ -1,0 +1,245 @@
+{
+ "built": "2026-12-13",
+ "retrieved": "2026-12-13",
+ "sources": {
+  "hifld": {
+   "name": "HIFLD Open Hospitals (archived; HIFLD Open was deactivated 2025-08-26)",
+   "mirror": "https://mapservices.pasda.psu.edu/server/rest/services/pasda/HIFLD_FEMA/MapServer/51",
+   "archive": "https://doi.org/10.3886/E239108V1",
+   "dataAsOf": "2024-05-14",
+   "license": "Public domain / 'None (Public Use)' per HIFLD metadata"
+  },
+  "cms": {
+   "name": "CMS Provider Data Catalog: Hospital General Information (xubh-q36u)",
+   "url": "https://data.cms.gov/provider-data/dataset/xubh-q36u",
+   "modified": "2026-10-26",
+   "license": "U.S. Government work, public"
+  },
+  "faa": {
+   "name": "FAA NASR 28-day subscription, APT CSV (5010 data)",
+   "cycle": "26_Nov_2026",
+   "effective": "2026-11-26",
+   "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+   "license": "U.S. Government work, public domain"
+  },
+  "osm": {
+   "name": "OpenStreetMap via Overpass API (emergency=emergency_ward_entrance)",
+   "snapshot": "2026-12-13",
+   "license": "ODbL 1.0, (c) OpenStreetMap contributors"
+  },
+  "stroke": {
+   "name": "CDC Atlas of Heart Disease and Stroke: stroke centers by certification (TJC, DNV, HFAP/ACHC, state)",
+   "url": "https://onemap.cdc.gov/onemapservices/rest/services/NCCDPHP/CDC_hospitals/MapServer",
+   "dataAsOf": "2022",
+   "snapshot": "2026-12-13",
+   "license": "U.S. Government work (CDC), public"
+  },
+  "trauma": {
+   "name": "Trauma levels: official state designation lists (AL, AR, AZ, CA, FL, IA, ID, IL, KS, MI, MN, MO, NE, NY, OR, TX, UT, WA, WI) and ACS verified trauma centers (national)",
+   "dataAsOf": "2026-12-13",
+   "snapshot": "2026-12-13",
+   "url": "https://www.facs.org/search/trauma-centers",
+   "license": "Public lists of state health departments and the American College of Surgeons; facts only",
+   "states": [
+    "AL",
+    "AR",
+    "AZ",
+    "CA",
+    "FL",
+    "IA",
+    "ID",
+    "IL",
+    "KS",
+    "MI",
+    "MN",
+    "MO",
+    "NE",
+    "NY",
+    "OR",
+    "TX",
+    "UT",
+    "WA",
+    "WI"
+   ],
+   "lists": {
+    "acs": {
+     "name": "American College of Surgeons, verified trauma centers (Trauma VRC), national",
+     "url": "https://www.facs.org/search/trauma-centers",
+     "retrieved": "2026-12-13",
+     "asOf": "2026-12-13",
+     "asOfNote": "content change detected by the hourly feed on 2026-12-13; this source publishes no list-level as-of date"
+    },
+    "tx": {
+     "name": "Texas DSHS designated trauma facilities",
+     "url": "https://www.dshs.texas.gov/dshs-ems-trauma-systems/trauma-system-development/texas-trauma-facilities",
+     "retrieved": "2026-12-05",
+     "asOf": "2026-12-03",
+     "asOfNote": "page: 'These lists are current as of December 3, 2026'"
+    },
+    "ca": {
+     "name": "California EMSA, ACS verified and LEMSA designated trauma centers",
+     "url": "https://emsa.ca.gov/wp-content/uploads/sites/71/2025/12/California-Designated-ACS-Verified-Trauma-Centers-12.02.25.pdf",
+     "retrieved": "2026-12-05",
+     "asOf": "2025-12-02",
+     "asOfNote": "PDF: 'Updated 12/2/2025' (newest EMSA posting found)"
+    },
+    "fl": {
+     "name": "Florida DOH designated trauma centers (DOH ArcGIS layer)",
+     "url": "https://services1.arcgis.com/CY1LXxl9zlJeBuRZ/arcgis/rest/services/Florida_Designated_Trauma_Centers/FeatureServer/0",
+     "retrieved": "2026-12-05",
+     "asOf": "2026-06-25",
+     "asOfNote": "ArcGIS layer last data edit 2026-06-25 (linked from floridahealth.gov)"
+    },
+    "ny": {
+     "name": "New York State DOH trauma centers",
+     "url": "https://www.health.ny.gov/professionals/ems/state_trauma/trauma2.htm",
+     "retrieved": "2026-12-05",
+     "asOf": "2026-07-08",
+     "asOfNote": "page 'Revised: July 2026', last modified 2026-07-08"
+    },
+    "ia": {
+     "name": "Iowa HHS verified trauma centers",
+     "url": "https://hhs.iowa.gov/media/10943/download?inline=",
+     "retrieved": "2026-12-05",
+     "asOf": "2025-09-01",
+     "asOfNote": "PDF footer 'Updated 09/2025'"
+    },
+    "wa": {
+     "name": "Washington DOH trauma designated services (DOH 530-101)",
+     "url": "https://www.doh.wa.gov/sites/default/files/2022-02/530101.pdf",
+     "retrieved": "2026-12-05",
+     "asOf": "2026-05-01",
+     "asOfNote": "DOH 530-101 'May 2026'"
+    },
+    "mi": {
+     "name": "Michigan MDHHS designated trauma hospitals",
+     "url": "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Trauma/Designation/Designation-List/List-of-Designated-Trauma-Facilities-9126.pdf",
+     "retrieved": "2026-12-05",
+     "asOf": "2026-09-01",
+     "asOfNote": "PDF: 'As of September 1, 2026' (newest posting found)"
+    },
+    "al": {
+     "name": "Alabama ADPH trauma centers (Alabama Trauma and Health System)",
+     "url": "https://www.alabamapublichealth.gov/aths/trauma-center-levels.html",
+     "retrieved": "2026-12-05",
+     "asOf": "2026-10-22",
+     "asOfNote": "page 'updated: October 22, 2026'"
+    },
+    "mn": {
+     "name": "Minnesota MDH designated trauma hospitals",
+     "url": "https://www.health.state.mn.us/facilities/traumasystem/documents/trauma_hospital_contacts.csv",
+     "retrieved": "2026-12-05",
+     "asOf": "2026-12-03",
+     "asOfNote": "CSV linked from MDH trauma hospital page: 'updated Dec. 3, 2026'; contact-name/email columns dropped from the raw copy"
+    },
+    "il": {
+     "name": "Illinois IDPH trauma centers by region",
+     "url": "https://idph.illinois.gov/DPHPublicInformation/api/EMS/getEMSTraumaCenters?region=",
+     "retrieved": "2026-12-05",
+     "asOf": "2026-10-27",
+     "asOfNote": "IDPH API lastUpdatedDate 2026-10-27 (the data source of the IDPH 'Trauma Centers by Region' page)"
+    },
+    "wi": {
+     "name": "Wisconsin DHS trauma care system hospitals (DHS trauma map layer)",
+     "url": "https://uatdhsgis.wi.gov/server/rest/services/Hosted/Wisconsin_Hospitals/FeatureServer/1",
+     "retrieved": "2026-12-05",
+     "asOf": "2026-11-05",
+     "asOfNote": "ArcGIS layer lastEditDate 2026-11-05; layer is the one the official DHS trauma map (dhsgis.wi.gov/dhs/traumacare) loads, hosted on DHS's 'uatdhsgis' server"
+    },
+    "ks": {
+     "name": "Kansas KDHE trauma centers (KDHE ArcGIS layer)",
+     "url": "https://services9.arcgis.com/Q6wTdPdCh608iNrJ/arcgis/rest/services/Kansas_Trauma_Centers_(Public)/FeatureServer/1",
+     "retrieved": "2026-12-05",
+     "asOf": "2026-09-01",
+     "asOfNote": "KDHE ArcGIS item data last edited 2026-09-01; only facility/level/address requested (no contacts)"
+    },
+    "ar": {
+     "name": "Arkansas Department of Health designated trauma centers",
+     "url": "https://healthy.arkansas.gov/wp-content/uploads/Designated-Trauma-Centers-10-20-2026.pdf",
+     "retrieved": "2026-12-05",
+     "asOf": "2026-10-20",
+     "asOfNote": "PDF: 'Last Updated: October 20, 2026'"
+    },
+    "ne": {
+     "name": "Nebraska DHHS trauma designated hospitals",
+     "url": "https://dhhs.ne.gov/OEHS%20Program%20Documents/Trauma%20Designated%20Hospitals.pdf",
+     "retrieved": "2026-12-05",
+     "asOf": "2025-01-10",
+     "asOfNote": "PDF: 'This list was last updated on 1/10/2025' - about 23 months old but the newest DHHS posting; transcribed to TSV without contact columns"
+    },
+    "az": {
+     "name": "Arizona ADHS state designated trauma centers",
+     "url": "https://www.azdhs.gov/documents/preparedness/emergency-medical-services-trauma-system/trauma/az-designated-trauma-centers.pdf",
+     "retrieved": "2026-12-05",
+     "asOf": "2026-11-20",
+     "asOfNote": "PDF page footer 11/20/26 (file title '...112026'), server last-modified 2026-12-01"
+    },
+    "or": {
+     "name": "Oregon Health Authority trauma hospitals",
+     "url": "https://www.oregon.gov/oha/PH/PROVIDERPARTNERRESOURCES/EMS/Documents/Oregon-Trauma-Hospitals.xlsx",
+     "retrieved": "2026-12-05",
+     "asOf": "2026-05-11",
+     "asOfNote": "XLSX document modified 2026-05-11 (server last-modified 2026-08-19); linked from the OHA Trauma System page"
+    },
+    "id": {
+     "name": "Idaho DHW Time Sensitive Emergency facility designations",
+     "url": "https://healthandwelfare.idaho.gov/providers/idaho-time-sensitive-emergency/idaho-tse-facility-designations",
+     "retrieved": "2026-12-05",
+     "asOf": "2026-11-25",
+     "asOfNote": "page modified 2026-11-25; entries marked * (pending application) are not used"
+    },
+    "ut": {
+     "name": "Utah Bureau of EMS list of Utah trauma centers",
+     "url": "https://ems.utah.gov/operations-and-response/specialty-care-vulnerable-populations/stroke-stemi-trauma-systems/",
+     "retrieved": "2026-12-05",
+     "asOf": "2026-12-05",
+     "asOfNote": "page gives no date; it is the live BEMS list (the only newer-than-2024 posting), so asOf = date checked"
+    },
+    "mo": {
+     "name": "Missouri DHSS hospital layer, TCD trauma designations",
+     "url": "https://gis.mo.gov/arcgis/rest/services/DHSS/medicalFacility/MapServer/0",
+     "retrieved": "2026-12-13",
+     "asOf": "2026-12-13",
+     "asOfNote": "content change detected by the hourly feed on 2026-12-13; this source publishes no list-level as-of date"
+    }
+   },
+   "rule": "State list first, ACS second; no current source means no level shown."
+  }
+ },
+ "coverage": {
+  "total": 6167,
+  "level_any": 1707,
+  "level_general": 1649,
+  "level_peds": 169,
+  "level_I_II_general": 549,
+  "cms_matched": 4744,
+  "er_yes": 4681,
+  "er_unknown": 1413,
+  "hifld_helipad_flag_Y": 4023,
+  "faa_heliport_matched": 3266,
+  "osm_er_entrance": 364,
+  "beds": 5811,
+  "phone": 6074,
+  "website": 3323,
+  "owner": 5940,
+  "general_level_I": 258,
+  "general_level_II": 291,
+  "general_level_III": 394,
+  "general_level_IV": 692,
+  "general_level_V": 14,
+  "stroke_records_matched": 1573,
+  "stroke_unmatched": 354,
+  "stroke_ambiguous_dropped": 13,
+  "stroke_records": 1940,
+  "stroke_any": 1567,
+  "stroke_csc": 311,
+  "stroke_tsc": 73,
+  "stroke_psc": 1068,
+  "stroke_asrh": 115,
+  "trauma_unverified_hifld_level": 710
+ },
+ "heliports_total": 5704,
+ "heliports_rooftop": 458,
+ "heliports_lighting_reported": 2563,
+ "heliports_surface_reported": 5704
+}

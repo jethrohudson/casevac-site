@@ -1,0 +1,111 @@
+              WA Department of Health Trauma Designated Services
+              Trauma Designation
+ Region       Adult Pediatric    Rehab                              Facility                                    City
+                I      IP         IR       Harborview Medical Center                                      Seattle
+               III                         EvergreenHealth Medical Center Kirkland                        Kirkland
+               III                         MultiCare Auburn Medical Center                                Auburn
+               III                         Overlake Medical Center & Clinics                              Bellevue
+               III                         Valley Medical Center                                          Renton
+               IV                          St. Anne Hospital                                              Burien
+  Central      IV                          St. Francis Hospital                                           Federal Way
+               IV                          University of Washington Medical Center – Northwest            Seattle
+                V                          Snoqualmie Valley Hospital                                     Snoqualmie
+                V                          St. Elizabeth Hospital                                         Enumclaw
+                                   I PR Seattle Children’s Hospital                                       Seattle
+                II     II P                Providence Sacred Heart Medical Center & Children’s Hospital   Spokane
+               III                         MultiCare Deaconess Hospital                                   Spokane
+               III                         MultiCare Valley Hospital                                      Spokane Valley
+               III                         Providence Holy Family Hospital                                Spokane
+               III                         St. Joseph Regional Medical Center                             Lewiston, ID
+               IV                          Newport Hospital & Health Services                             Newport
+               IV                          Providence Mount Carmel Hospital                               Colville
+               IV                          Providence St. Joseph’s Hospital                               Chewelah
+               IV                          Pullman Regional Hospital                                      Pullman
+   East        IV                          Tri-State Memorial Hospital                                    Clarkston
+                V                          Ferry County Memorial Hospital                                 Republic
+                V                          Garfield County Hospital District                              Pomeroy
+                V                          Lincoln Hospital                                               Davenport
+                V                          Odessa Memorial Healthcare Center                              Odessa
+                V                          Othello Community Hospital                                     Othello
+                V                          Whitman Hospital & Medical Center                              Colfax
+                                I PR / I R Providence St. Luke’s Rehabilitation Medical Center            Spokane
+                II                         PeaceHealth St. Joseph Medical Center                          Bellingham
+                II    III P                Providence Regional Medical Center Everett                     Everett
+               III                         Island Hospital                                                Anacortes
+               III                         Skagit Valley Hospital                                         Mt Vernon
+               IV                          Cascade Valley Hospital                                        Arlington
+  North
+               IV                          EvergreenHealth Monroe Medical Center                          Monroe
+               IV                          PeaceHealth United General Medical Center                      Sedro-Woolley
+               IV                          Peace Island Medical Center                                    Friday Harbor
+               IV                          Swedish Edmonds                                                Edmonds
+               IV                          Whidbey Health Medical Center                                  Coupeville
+               III    III P        II R    Confluence Health                                              Wenatchee
+               III                         Samaritan Healthcare                                           Moses Lake
+   North       IV                          Lake Chelan Community Hospital                                 Chelan
+  Central
+               IV                          Mid-Valley Hospital                                            Omak
+               IV                          North Valley Hospital                                          Tonasket
+               IV                          Coulee Medical Center                                          Grand Coulee
+               IV                          Three Rivers Hospital                                          Brewster
+                V                          Cascade Medical Center                                         Leavenworth
+                V                          Columbia Basin Hospital                                        Ephrata
+               IV                          Quincy Valley Medical Center                                   Quincy
+
+
+
+
+DOH 530-101
+May 2026
+              WA Department of Health Trauma Designated Services
+               Trauma Designation
+ Region                                                               Facility                                       City
+              Adult    Pediatric   Rehab
+                III                         Olympic Medical Center                                           Port Angeles
+                III                         St. Michael Medical Center                                       Silverdale
+                IV                          Forks Community Hospital                                         Forks
+ Northwest
+                IV                          Jefferson Healthcare                                             Port Townsend
+                IV                          Mason General Hospital                                           Shelton
+                 II      III P              Kadlec Regional Medical Center                                   Richland
+                III                 II R    Providence St. Mary Medical Center                               Walla Walla
+                III                         Trios Health                                                     Kennewick
+                III      III P              MultiCare Yakima Memorial                                        Yakima
+                IV                          Kittitas Valley Healthcare                                       Ellensburg
+  South         IV                          Astria Sunnyside Hospital                                        Sunnyside
+  Central       IV                          Astria Toppenish                                                 Toppenish
+                IV                  II R    Lourdes Medical Center                                           Pasco
+                IV                          Prosser Memorial Hospital                                        Prosser
+                 V                          Dayton General Hospital                                          Dayton
+                 II                 II R    PeaceHealth Southwest Medical Center                             Vancouver
+                III                         PeaceHealth St. John Medical Center                              Longview
+                IV                          Ocean Beach Hospital                                             Ilwaco
+ Southwest
+                V                           Skyline Hospital                                                 White Salmon
+                 II                         Madigan Army Medical Center                                      JB Lewis McChord
+                         II P               Mary Bridge Children’s Hospital & Health Center                  Tacoma
+                 II                         St. Joseph Medical Center                                        Tacoma
+                 II                         Tacoma General Hospital                                          Tacoma
+                III                         Harbor Regional Health Community Hospital                        Aberdeen
+                III                 IR      MultiCare Good Samaritan Hospital                                Puyallup
+                III                         Providence St. Peter Hospital                                    Olympia
+   West         IV                          MultiCare Allenmore Hospital                                     Tacoma
+                IV                          Providence Centralia Hospital                                    Centralia
+                IV                          St. Anthony Hospital                                             Gig Harbor
+                IV                          St. Clare Hospital                                               Lakewood
+                IV                          Summit Pacific Medical Center                                    Elma
+                 V                          Arbor Health Morton Hospital                                     Morton
+                 V                          Willapa Harbor Hospital                                          South Bend
+
+
+
+
+     To request this document in another format, call 1-800-525-0127. Deaf or hard of hearing customers, please call 711
+     (Washington Relay) or email doh.information@doh.wa.gov.
+
+
+
+
+DOH 530-101
+May 2026
+

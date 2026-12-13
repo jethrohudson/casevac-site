@@ -1,0 +1,343 @@
+{
+ "note": "Hand-verified matches where the official list uses a legal or new name that shares no words with the 2024 HIFLD name. Each entry was checked against the facility's address/city and a public source. id \"ADD\" = the facility has no row of its own in the bundle (new building or separate children's hospital); it is added from the ACS record's own address and coordinates.",
+ "aliases": [
+  {
+   "source": "tx",
+   "source_name": "BSA HOSPITAL LLC",
+   "id": "0000679106",
+   "hifld_name": "Baptist St Anthonys Hospital, Amarillo 79106",
+   "why": "BSA Hospital, LLC is the licensed entity of Baptist St. Anthony's Hospital, Amarillo; only BSA hospital in Amarillo 79106"
+  },
+  {
+   "source": "acs",
+   "source_name": "Medical University of South Carolina",
+   "id": "0006929425",
+   "hifld_name": "Musc Medical Center, Charleston",
+   "why": "ACS point 172 m from the MUSC Medical Center row; same institution"
+  },
+  {
+   "source": "acs",
+   "source_name": "MUSC Children's Hospital",
+   "id": "0006929425",
+   "hifld_name": "Musc Medical Center, Charleston",
+   "why": "Bundle has no separate MUSC children's row; HIFLD already listed Level I pediatric on the MUSC row (children's hospital is on the same campus, ~0.5 km)"
+  },
+  {
+   "source": "acs",
+   "source_name": "MaineHealth Portland",
+   "id": "0000904102",
+   "hifld_name": "Maine Medical Center, Portland",
+   "why": "Maine Medical Center was renamed MaineHealth Maine Medical Center Portland; only Level I in Maine"
+  },
+  {
+   "source": "acs",
+   "source_name": "NYC Health + Hospitals/Lincoln",
+   "id": "0015710451",
+   "hifld_name": "Lincoln Medical And Mental Health Center, Bronx",
+   "why": "ACS point 123 m from the row; NYS DOH lists the same facility (PFI 1172)"
+  },
+  {
+   "source": "acs",
+   "source_name": "Carilion Roanoke Memorial Hospital",
+   "id": "0007924014",
+   "hifld_name": "Carilion Medical Center, 1906 Belleview Ave, Roanoke",
+   "why": "Same address as the ACS record and its point is 11 m from the ACS point; the other row with this address (0007124134) has coordinates ~69 km away"
+  },
+  {
+   "source": "acs",
+   "source_name": "University of Arkansas for Medical Sciences",
+   "id": "0003072205",
+   "hifld_name": "Uams Medical Center, 4301 W Markham St, Little Rock",
+   "why": "UAMS = University of Arkansas for Medical Sciences; row is 43 m from the ACS point"
+  },
+  {
+   "source": "acs",
+   "source_name": "UC San Diego Medical Center",
+   "id": "0051092103",
+   "hifld_name": "Uc San Diego Health Hillcrest - Hillcrest Medical Center, 200 W Arbor Dr",
+   "why": "ACS lists 'UC San Diego Medical Center - Hillcrest', 200 W. Arbor Drive; the other row at that address is the transplant unit"
+  },
+  {
+   "source": "acs",
+   "source_name": "Norton Children's Hospital",
+   "id": "ADD",
+   "hifld_name": "(none)",
+   "why": "Separate children's hospital at 231 E Chestnut St, Louisville; the bundle only has Norton adult rows nearby"
+  },
+  {
+   "source": "mn",
+   "source_name": "Mayo Clinic Hospital Saint Marys Campus",
+   "id": "0000255902",
+   "hifld_name": "Mayo Clinic Hospital Rochester, 1216 2nd St SW, Rochester 55902",
+   "why": "1216 2nd St SW is the Saint Marys campus address; the Methodist campus has its own row"
+  },
+  {
+   "source": "mn",
+   "source_name": "Mayo Clinic Hospital Eugenio Litta Children's Hospital",
+   "id": "0000255902",
+   "hifld_name": "Mayo Clinic Hospital Rochester, 1216 2nd St SW, Rochester 55902",
+   "why": "Eugenio Litta Children's Hospital is inside Mayo Saint Marys campus; bundle has no separate children's row (row already Level I pediatric from ACS)"
+  },
+  {
+   "source": "mn",
+   "source_name": "Hennepin Healthcare Children's Hospital",
+   "id": "0000455415",
+   "hifld_name": "Hennepin County Medical Ctr, Minneapolis 55415",
+   "why": "HCMC's pediatric trauma service is in the HCMC hospital; no separate row (row already Level I pediatric)"
+  },
+  {
+   "source": "mn",
+   "source_name": "M Health Fairview University of Minnesota Medical Center - East Bank",
+   "id": "0000000058",
+   "hifld_name": "University Of Minnesota Medical Center-Fairview-East Bank-Er, 500 Harvard St SE, Minneapolis 55455",
+   "why": "same facility and address, older name"
+  },
+  {
+   "source": "mn",
+   "source_name": "Fairview Range Medical Center",
+   "id": "0002155746",
+   "hifld_name": "University Medical Ctr Mesabi, 750 E 34th St, Hibbing 55746",
+   "why": "Fairview Range Medical Center is the former University Medical Center-Mesabi at 750 E 34th St; only hospital in Hibbing"
+  },
+  {
+   "source": "mn",
+   "source_name": "Lake Region Healthcare Elbow Lake Medical Center",
+   "id": "0014356531",
+   "hifld_name": "Prairie Ridge Hosp Hlth Serv, 1411 Hwy 79 E, Elbow Lake 56531",
+   "why": "Prairie Ridge Hospital became Lake Region Healthcare's Elbow Lake Medical Center; only hospital in Elbow Lake"
+  },
+  {
+   "source": "mn",
+   "source_name": "Ridgeview LeSueur Medical Center",
+   "id": "0011056058",
+   "hifld_name": "Ridgeview Lesueur Ltcandrehab Ct, 621 S 4th St, Le Sueur 56058",
+   "why": "same address as Ridgeview Le Sueur Medical Center (critical access hospital); HIFLD name garbled; only hospital row in Le Sueur"
+  },
+  {
+   "source": "wi",
+   "source_name": "Mercyhealth Hospital and Medical Center–Walworth",
+   "id": "0013553147",
+   "hifld_name": "Mercy Walworth Hospital And Medical Center, N2950 State Rd 67, Lake Geneva 53147",
+   "why": "same facility (Mercyhealth brand); same address and town"
+  },
+  {
+   "source": "ks",
+   "source_name": "Advent Health Ottawa",
+   "id": "0010366067",
+   "hifld_name": "Adventhealth Otawa, 1301 S Main St, Ottawa 66067",
+   "why": "same facility (HIFLD misspells Ottawa); KDHE point is at the same site; only hospital in Ottawa"
+  },
+  {
+   "source": "ar",
+   "source_name": "University of Arkansas for Medical Sciences",
+   "id": "0003072205",
+   "hifld_name": "Uams Medical Center, Little Rock 72205",
+   "why": "same institution (also an ACS alias)"
+  },
+  {
+   "source": "ar",
+   "source_name": "Freeman Health Bentonville Medical Center",
+   "id": "0000400000",
+   "hifld_name": "Northwest Medical Center - Bentonville, 3000 Medical Center Pkwy",
+   "why": "Freeman Health System bought Northwest Health's hospitals from CHS on June 1, 2026 (CHS/Freeman press releases); only hospital in Bentonville"
+  },
+  {
+   "source": "ar",
+   "source_name": "Freeman Health Regional Medical Center",
+   "id": "0002972764",
+   "hifld_name": "Northwest Medical Center, 609 W Maple Ave, Springdale 72764",
+   "why": "renamed after the June 1, 2026 Freeman acquisition of Northwest Health; Northwest Medical Center-Springdale was the system's regional hospital"
+  },
+  {
+   "source": "ar",
+   "source_name": "Freeman Health Siloam Springs Medical Center",
+   "id": "0000172761",
+   "hifld_name": "Siloam Springs Regional Hospital, 603 N Progress Ave",
+   "why": "renamed after the June 1, 2026 Freeman acquisition of Northwest Health; only hospital in Siloam Springs"
+  },
+  {
+   "source": "ar",
+   "source_name": "Baptist Memorial Health - Paragould",
+   "id": "0006272450",
+   "hifld_name": "Arkansas Methodist Medical Center, 900 W Kingshighway, Paragould",
+   "why": "Arkansas Methodist Medical Center merged into Baptist Memorial Health Care Feb 28, 2026 (Baptist Memorial-Paragould); only hospital in Paragould"
+  },
+  {
+   "source": "ne",
+   "source_name": "CHI Health Creighton University Medical Center Bergan",
+   "id": "0105668124",
+   "hifld_name": "Alegent Health, 7500 Mercy Rd, Omaha 68124",
+   "why": "7500 Mercy Rd is CHI Health Creighton University Medical Center-Bergan Mercy (the ACS record for it sits 39 m from this row). Not the 415 S 25th Ave row that HIFLD also names Bergan Mercy"
+  },
+  {
+   "source": "ne",
+   "source_name": "Bryan Medical Center West",
+   "id": "0106268502",
+   "hifld_name": "Bryan Medical Center, 2300 S 16th St, Lincoln 68502",
+   "why": "2300 S 16th St is Bryan West Campus (the 1600 S 48th St row is Bryan East)"
+  },
+  {
+   "source": "ne",
+   "source_name": "CHI Health Good Samaritan Hospital",
+   "id": "0196785261",
+   "hifld_name": "Chi Nebraska, 10 E 31st St, Kearney 68847",
+   "why": "10 E 31st St is CHI Health Good Samaritan's address"
+  },
+  {
+   "source": "ne",
+   "source_name": "Great Plains Regional Medical Center",
+   "id": "0004069101",
+   "hifld_name": "North Platte Ne Hospital Corporation, 601 W Leota St",
+   "why": "601 W Leota St is Great Plains Health; only hospital in North Platte"
+  },
+  {
+   "source": "ne",
+   "source_name": "CHI Health St. Elizabeth",
+   "id": "0105968510",
+   "hifld_name": "Catholic Health Initiatives, 555 S 70th St, Lincoln",
+   "why": "555 S 70th St is CHI Health St. Elizabeth"
+  },
+  {
+   "source": "ne",
+   "source_name": "Annie Jeffrey Memorial County Health Center",
+   "id": "0007868651",
+   "hifld_name": "Polk County, 531 Beebe St, Osceola",
+   "why": "531 Beebe St is Annie Jeffrey Memorial County Health Center; only hospital in Osceola"
+  },
+  {
+   "source": "ne",
+   "source_name": "Kimball Health Services",
+   "id": "0003669145",
+   "hifld_name": "Kimball County, 505 S Burg St, Kimball",
+   "why": "505 S Burg St is Kimball Health Services' hospital address (the other Kimball row, 255 W 4th St, stays blank)"
+  },
+  {
+   "source": "ne",
+   "source_name": "Litzenberg Memorial County Hospital",
+   "id": "0001668826",
+   "hifld_name": "Merrick Medical Center, 1715 26th St, Central City",
+   "why": "Litzenberg Memorial County Hospital was renamed Merrick Medical Center; same address; only hospital in Central City"
+  },
+  {
+   "source": "ne",
+   "source_name": "St. Francis Memorial Hospital",
+   "id": "0003368788",
+   "hifld_name": "Franciscan Care Services, Inc, 430 N Monitor St, West Point",
+   "why": "430 N Monitor St is St. Francis Memorial Hospital (Franciscan Care Services is its operator); only hospital in West Point"
+  },
+  {
+   "source": "ne",
+   "source_name": "Tri Valley Health Systems",
+   "id": "0000869022",
+   "hifld_name": "Cambridge Memorial Hospital, Inc, 1305 W Hwy 6/34, Cambridge",
+   "why": "Tri Valley Health System operates the Cambridge hospital at 1305 W Hwy 6/34; only hospital in Cambridge"
+  },
+  {
+   "source": "ne",
+   "source_name": "Tri-County Hospital",
+   "id": "0008868850",
+   "hifld_name": "Lexington Regional Health Center, 1201 N Erie St, Lexington",
+   "why": "Lexington Regional Health Center is the former Tri-County Hospital (same address); only hospital in Lexington"
+  },
+  {
+   "source": "or",
+   "source_name": "Oregon Health & Sciences University",
+   "id": "0002797223",
+   "hifld_name": "Ohsu Hospital And Clinics, Portland 97239",
+   "why": "same institution"
+  },
+  {
+   "source": "or",
+   "source_name": "Doernbecher Children's Hospital",
+   "id": "0002797223",
+   "hifld_name": "Ohsu Hospital And Clinics, Portland 97239",
+   "why": "OHSU Doernbecher Children's Hospital is part of the OHSU hospital on Marquam Hill; no separate row (row already Level I pediatric)"
+  },
+  {
+   "source": "or",
+   "source_name": "Randall Children's Hospital",
+   "id": "0001797227",
+   "hifld_name": "Legacy Emanuel Medical Center, Portland 97227",
+   "why": "Randall Children's Hospital is on the Legacy Emanuel campus; no separate row (row already Level I pediatric)"
+  },
+  {
+   "source": "or",
+   "source_name": "Adventist Health Columbia Gorge",
+   "id": "0002597015",
+   "hifld_name": "Mid - Columbia Medical Center, 1700 E 19th St, The Dalles",
+   "why": "Mid-Columbia Medical Center became Adventist Health Columbia Gorge (2022); same address; only hospital in The Dalles"
+  },
+  {
+   "source": "ut",
+   "source_name": "IMC",
+   "id": "0002384107",
+   "hifld_name": "Intermountain Medical Center, Murray",
+   "why": "'IMC' is Intermountain Medical Center, Utah's other adult Level I"
+  },
+  {
+   "source": "ut",
+   "source_name": "University Hospital and Medical Center",
+   "id": "0003384112",
+   "hifld_name": "University Of Utah Hospitals And Clinics, Salt Lake City",
+   "why": "University of Utah Hospital, the Level I in Salt Lake City"
+  },
+  {
+   "source": "ut",
+   "source_name": "Primary Childrens Medical Center SLC",
+   "id": "0005084113",
+   "hifld_name": "Primary Children'S Hospital, Salt Lake City",
+   "why": "the list says SLC, so the Salt Lake City campus, not the Lehi campus"
+  },
+  {
+   "source": "ut",
+   "source_name": "Holy Cross Hospital Mountain Point-Lehi",
+   "id": "0007384043",
+   "hifld_name": "Mountain Point Medical Center, 3000 N Triumph Blvd, Lehi",
+   "why": "Mountain Point Medical Center became Holy Cross Hospital - Mountain Point (CommonSpirit/Holy Cross bought the Jordan Valley hospitals)"
+  },
+  {
+   "source": "ut",
+   "source_name": "Castle View Hospital",
+   "id": "0004184501",
+   "hifld_name": "Castleview Hospital, Price",
+   "why": "same hospital (spacing); only Castleview in Utah"
+  },
+  {
+   "source": "ut",
+   "source_name": "Fillmore Hospital",
+   "id": "0000484631",
+   "hifld_name": "Fillmore Community Hospital, Fillmore",
+   "why": "only hospital in Fillmore"
+  },
+  {
+   "source": "ut",
+   "source_name": "Mt. West Medical Center",
+   "id": "0004784074",
+   "hifld_name": "Mountain West Medical Center, Tooele",
+   "why": "Mt. = Mountain; only Mountain West Medical Center in Utah"
+  }
+ ],
+ "type_fixes": [
+  {
+   "id": "0010579201",
+   "name": "Childress Regional Medical Center, Childress TX",
+   "from": "CHILDREN",
+   "to": "GENERAL ACUTE CARE",
+   "why": "HIFLD typed it CHILDREN (the town is Childress); it is a general/critical-access hospital and Texas DSHS lists it as an adult Level IV. Left as CHILDREN, the app would never use its level for an adult."
+  },
+  {
+   "id": "0015399204",
+   "name": "Sacred Heart Medical Center And Childrens Hospital, Spokane WA",
+   "from": "CHILDREN",
+   "to": "GENERAL ACUTE CARE",
+   "why": "Providence Sacred Heart is Spokane's adult Level II trauma center with a children's hospital inside; Washington DOH lists adult Level II and pediatric Level II. Typed CHILDREN, the app would hide the adult level."
+  },
+  {
+   "id": "0010366067",
+   "name": "Adventhealth Otawa, Ottawa KS",
+   "from": "LONG TERM CARE",
+   "to": "GENERAL ACUTE CARE",
+   "why": "AdventHealth Ottawa is Ottawa's acute-care hospital with a 24-hour emergency department, and KDHE lists it as a Level IV trauma center. HIFLD typed it LONG TERM CARE (as it did many Kansas hospitals) and CMS has no ED flag for it, so the app would have shown a verified trauma center as having no ER."
+  }
+ ]
+}

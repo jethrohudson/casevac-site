@@ -1,0 +1,65 @@
+{
+ "version": 1,
+ "generated_at": "2026-12-13T18:00:29Z",
+ "sources": {
+  "hifld_hospitals": {
+   "as_of": "2024-05-14",
+   "url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda/HIFLD_FEMA/MapServer/51"
+  },
+  "cms_hospital_general_information": {
+   "as_of": "2026-10-26",
+   "url": "https://data.cms.gov/provider-data/dataset/xubh-q36u"
+  },
+  "faa_nasr_heliports": {
+   "as_of": "2026-11-26",
+   "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/"
+  },
+  "osm_er_entrances": {
+   "as_of": "2026-12-13",
+   "url": "https://www.openstreetmap.org (via Overpass API)"
+  },
+  "cdc_stroke_centers": {
+   "as_of": "2022",
+   "url": "https://onemap.cdc.gov/onemapservices/rest/services/NCCDPHP/CDC_hospitals/MapServer"
+  },
+  "trauma_levels": {
+   "as_of": "2026-12-13",
+   "url": "https://www.facs.org/search/trauma-centers"
+  },
+  "er_entrances": {
+   "as_of": "2026-11-30",
+   "url": "https://www.openstreetmap.org (OSM entrances) + hospital websites (see er_entrances.json w)"
+  },
+  "air_ambulance_dispatch": {
+   "as_of": "2026-11-11",
+   "url": "operator public web pages (each row cites its own sourceURL)"
+  }
+ },
+ "files": [
+  {
+   "name": "hospitals.json",
+   "sha256": "2b04d86d8867601214406f8dab95860e1d539140da1d4f6b8e603c67a6d533a9",
+   "bytes": 2945073
+  },
+  {
+   "name": "heliports.json",
+   "sha256": "b6678e705d9df99b4bfc9e04612657ee3bed8d361e765b95feb3c55aece768e3",
+   "bytes": 1084094
+  },
+  {
+   "name": "er_entrances.json",
+   "sha256": "58b21e29eed25ca1d2c08ffb6144f9f01c1bf7addf7b0d5d7ecd83b4537143f9",
+   "bytes": 9409
+  },
+  {
+   "name": "airmed.json",
+   "sha256": "cc63ab4e7b18480ff422879595f189aeb34d3b5486adf4753da7c94bfca12e48",
+   "bytes": 128004
+  },
+  {
+   "name": "dataset_meta.json",
+   "sha256": "221ae75586448f8599dfdb9040d6ec434cc69c21fcf9e3bcf8b0c7f78e464497",
+   "bytes": 10089
+  }
+ ]
+}

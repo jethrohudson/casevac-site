@@ -1,0 +1,84 @@
+name: CASEVAC data feed
+
+# Hourly signed reference-data feed for the CASEVAC apps, published at https://casevac.app/data/v1/
+# (hospitals, trauma levels, stroke certs, ER entrances, heliports / LZs, air-ambulance dispatch numbers).
+# Each run: fetch public sources -> rebuild -> validate -> (only if content changed) bump version, sign, commit.
+# If validation fails nothing is published. The signing key lives ONLY in the repo secret CASEVAC_FEED_SIGNING_KEY.
+
+on:
+  schedule:
+    - cron: "17 * * * *"          # hourly at :17
+  workflow_dispatch:
+    inputs:
+      refresh_er:
+        description: "Also re-pull OSM ER entrances now (otherwise weekly, Sunday 06:17 UTC)"
+        type: boolean
+        default: false
+
+concurrency:
+  group: casevac-feed
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install signer dependency
+        run: pip install cryptography
+
+      - name: Fetch public sources (HIFLD, CMS, FAA NASR, OSM, CDC)
+        run: bash feed/pipeline/fetch_sources.sh
+
+      - name: Refresh machine-readable trauma lists (best effort)
+        run: python3 feed/pipeline/refresh_trauma.py
+
+      - name: Rebuild hospitals, heliports, metadata
+        run: |
+          mkdir -p feed/work/built
+          EP_DATA_OUT=feed/work/built python3 feed/pipeline/build_dataset.py > feed/work/build.log
+          tail -n 4 feed/work/build.log
+
+      - name: Weekly ER-entrance refresh (OSM)
+        timeout-minutes: 90
+        continue-on-error: true
+        run: |
+          WEEKLY=false
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.refresh_er }}" = "true" ]; then WEEKLY=true; fi
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%u%H)" = "706" ]; then WEEKLY=true; fi
+          if [ "$WEEKLY" = "true" ]; then
+            bash feed/pipeline/refresh_er.sh "$PWD/feed/work/built" "$PWD/feed/work/er_entrances.json" "$PWD/data/v1/er_entrances.json"
+          else
+            echo "not the weekly ER slot - carrying er_entrances.json forward"
+          fi
+
+      - name: Validate, sign, write data/v1
+        id: publish
+        env:
+          CASEVAC_FEED_SIGNING_KEY: ${{ secrets.CASEVAC_FEED_SIGNING_KEY }}
+        run: |
+          ER=""
+          [ -f feed/work/er_entrances.json ] && ER="--er-new feed/work/er_entrances.json"
+          python3 feed/build_feed.py --built feed/work/built --out data/v1 $ER --sign
+
+      - name: Verify what was written (signature, hashes) before committing
+        if: steps.publish.outputs.changed == 'true'
+        run: python3 feed/verify_feed.py data/v1 "$(cat feed/PUBLIC_KEY.txt)"
+
+      - name: Commit and push
+        if: steps.publish.outputs.changed == 'true'
+        run: |
+          git config user.name "casevac-feed[bot]"
+          git config user.email "casevac-feed@users.noreply.github.com"
+          git add data/v1 feed/pipeline/trauma/raw
+          git commit -m "Data feed v${{ steps.publish.outputs.version }}: $(date -u +%FT%TZ)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break || sleep 10; done

@@ -1,0 +1,122 @@
+                                      Michigan Designated Trauma Hospitals
+                                            As of September 1, 2026
+Hospital Name                                                   Location         Adult       Peds     Region Exp. Date
+Aspire Deckerville Community Hospital                           Deckerville      Level IV                  3 2/16/29
+Aspire Hills and Dales General Hospital                         Cass City        Level IV                  3 5/28/28
+Aspire Marlette Regional Hospital                               Marlette         Level IV                  3 10/24/27
+Aspirus Ironwood Hospital                                       Ironwood         Level IV                  8    4/2/27
+Aspirus Keweenaw Hospital                                       Laurium          Level IV                  8 8/17/29
+Baraga County Memorial Hospital                                 L’Anse           Level IV                  8 9/11/27
+Beacon Kalamazoo                                                Kalamazoo        Level II                  5 5/11/27
+Bronson Battle Creek Hospital                                   Battle Creek     Level IV                  5 1/18/29
+Bronson Lakeview Hospital                                       Paw Paw          Level IV                  5 12/6/28
+Bronson Methodist Hospital                                      Kalamazoo        Level I                   5 10/10/27
+Bronson South Haven Hospital                                    South Haven      Level IV                  5 11/30/26
+C.S. Mott Children’s Hospital                                   Ann Arbor                    Level I      2S    2/2/28
+Chelsea Hospital                                                Chelsea          Level IV                 2S 2/28/27
+Children’s Hospital of Michigan                                 Detroit                      Level I      2S 10/16/26
+Corewell Health Beaumont Grosse Pointe Hospital                 Grosse Pointe    Level III                2S    3/4/29
+Corewell Health Beaumont Troy Hospital                          Troy             Level II                 2N    6/4/28
+Corewell Health Big Rapids Hospital                             Big Rapids       Level IV                  6 10/16/26
+Corewell Health Dearborn Hospital                               Dearborn         Level II                 2S 1/25/29
+Corewell Health Farmington Hills Hospital                       Farmington Hills Level II                 2N 1/26/26
+Corewell Health Gerber Hospital                                 Fremont          Level IV                  6 11/14/28
+Corewell Health Grand Rapids Hospitals Blodgett Hospital        Grand Rapids     Level III                 6 1/25/27
+Corewell Health Grand Rapids Hospitals Butterworth Hospital     Grand Rapids     Level I                   6    3/6/28
+Corewell Health Grand Rapids Hospitals Helen DeVos Children’s   Grand Rapids                 Level I       6    3/6/28
+Corewell Health Greenville Hospital                             Greenville       Level IV                  6 9/13/26
+Corewell Health Ludington Hospital                              Ludington        Level IV                  6 4/12/29
+Corewell Health Pennock Hospital                                Hastings         Level IV                  5 3/11/27
+Corewell Health Reed City Hospital                              Reed City        Level IV                  6    4/4/28
+Corewell Health South Niles Hospital                            Niles            Level IV                  5 3/13/29
+Corewell Health South St. Joseph Hospital                       St. Joseph       Level III                 5 8/15/27
+Corewell Health South Watervliet Hospital                       Watervliet       Level IV                  5    6/1/28
+Corewell Health Taylor Hospital                                 Taylor           Level IV                 2S 9/17/26
+Corewell Health Trenton Hospital                                Trenton          Level II                 2S 12/13/26
+Corewell Health Wayne Hospital                                  Wayne            Level IV                 2S 4/17/28
+Corewell Health William Beaumont University Hospital            Royal Oak        Level I     Level II     2N 2/18/27
+Corewell Health Zeeland Hospital                                Zeeland          Level III                 6    2/1/29
+Covenant HealthCare                                             Saginaw          Level II    Level II      3 12/16/25
+Detroit Receiving Hospital                                      Detroit          Level I                  2S 3/26/27
+DMC Huron Valley-Sinai Hospital                                 Commerce         Level III                2N 11/10/26
+DMC Sinai-Grace Hospital                                        Detroit          Level II                 2S 11/5/27
+Eaton Rapids Medical Center                                     Eaton Rapids     Level IV                  1 10/6/26
+Garden City Hospital                                            Garden City      Level III                2S 6/17/27
+Harbor Beach Community Hospital                                 Harbor Beach     Level IV                  3 5/20/27
+Helen Newberry Joy Hospital                                     Newberry         Level IV                  8 5/18/27
+Henry Ford Genesys Hospital                                     Grand Blanc      Level III                 3 6/30/28
+Henry Ford Hospital                                             Detroit          Level I                  2S 4/30/29
+Henry Ford Jackson Hospital                                     Jackson          Level II                  1 1/18/27
+                                     Michigan Designated Trauma Hospitals
+                                           As of September 1, 2026
+Hospital Name                                              Location          Adult     Peds Region Exp. Date
+Henry Ford Macomb Hospital                                 Clinton Twp       Level II           2N 2/27/27
+Henry Ford Providence Novi Hospital                        Novi              Level II           2N 3/20/28
+Henry Ford Rochester Hospital                              Rochester         Level III          2N    6/6/26
+Henry Ford St. John Hospital                               Detroit           Level I Level II   2S 10/23/27
+Henry Ford Warren Hospital                                 Warren            Level III          2N 4/26/29
+Henry Ford West Bloomfield                                 West Bloomfield   Level III          2N 1/19/28
+Henry Ford Wyandotte Hospital                              Wyandotte         Level III          2S 12/2/27
+Hillsdale Hospital                                         Hillsdale         Level IV            1    5/7/28
+Holland Hospital                                           Holland           Level III           6 8/24/28
+Hurley Medical Center                                      Flint             Level I             3    6/1/28
+Hurley Medical Center                                      Flint                       Level II  3    6/1/26
+Insight Hospital and Medical Center Coldwater              Coldwater         Level IV            5 10/14/26
+Lake Huron Medical Center                                  Port Huron        Level III          2N 12/6/27
+Mackinac Straits Health System                             St. Ignace        Level IV            7 1/25/27
+Marshfield Medical Center Dickinson                        Iron Mountain     Level IV            8 11/23/26
+McKenzie Health System                                     Sandusky          Level IV            3 3/16/28
+McLaren Bay Region                                         Bay City          Level III           3 7/17/27
+McLaren Caro Region                                        Caro              Level IV            3    5/5/27
+McLaren Central Michigan                                   Mt. Pleasant      Level IV            6 9/23/28
+McLaren Flint                                              Flint             Level III           3 7/24/27
+McLaren Greater Lansing                                    Lansing           Level III           1 6/19/27
+McLaren Lapeer Region                                      Lapeer            Level II            3 11/17/26
+McLaren Macomb Hospital                                    Mt. Clemens       Level II           2N 4/12/29
+McLaren Northern Michigan                                  Petoskey          Level II            7 1/22/27
+McLaren Oakland Hospital                                   Pontiac           Level II           2N 12/25/28
+McLaren Port Huron                                         Port Huron        Level III          2N 12/8/26
+McLaren Thumb Region                                       Bad Axe           Level IV            3 7/13/27
+Memorial Healthcare                                        Owosso            Level IV            1 10/3/27
+Munson Healthcare Cadillac Hospital                        Cadillac          Level IV            7 10/9/27
+Munson Healthcare Charlevoix Hospital                      Charlevoix        Level IV            7 6/11/27
+Munson Healthcare Grayling Hospital                        Grayling          Level IV            7 6/19/29
+Munson Healthcare Manistee Hospital                        Manistee          Level IV            7 9/12/26
+Munson Healthcare Otsego Memorial Hospital                 Gaylord           Level IV            7 10/29/26
+Munson Healthcare Paul Oliver Memorial Hospital            Frankfort         Level IV            7    4/8/27
+Munson Medical Center                                      Traverse City     Level II            7 5/12/27
+MyMichigan Medical Center Alma                             Alma              Level IV            1 11/30/28
+MyMichigan Medical Center Alpena                           Alpena            Level III           7 10/17/27
+MyMichigan Medical Center Clare                            Clare             Level IV            6 5/22/27
+MyMichigan Medical Center Gladwin                          Gladwin           Level IV            3    1/9/28
+MyMichigan Medical Center Midland                          Midland           Level II            3 1/27/27
+MyMichigan Medical Center Saginaw                          Saginaw           Level II            3 11/26/27
+MyMichigan Medical Center Sault                            Sault St. Marie   Level IV            8 8/28/27
+MyMichigan Medical Center Standish                         Standish          Level IV            3    6/5/26
+MyMichigan Medical Center Tawas                            Tawas City        Level IV            3 3/16/29
+MyMichigan Medical Center West Branch                      West Branch       Level IV            3 2/14/27
+Oaklawn Hospital                                           Marshall          Level III           5 7/20/28
+                                      Michigan Designated Trauma Hospitals
+                                            As of September 1, 2026
+Hospital Name                                               Location         Adult     Peds   Region Exp. Date
+OSF St. Francis Hospital                                    Escanaba         Level IV              8 9/13/27
+ProMedica Charles & Virginia Hickman Hospital               Adrian           Level IV              1 6/11/28
+ProMedica Monroe Regional Hospital                          Monroe           Level IV             2S 12/11/28
+Scheurer Hospital                                           Pigeon           Level IV              3 2/26/27
+Trinity Health Ann Arbor Hospital                           Ypsilanti        Level I              2S 6/19/26
+Trinity Health Grand Rapids                                 Grand Rapids     Level II              6 10/29/26
+Trinity Health Livingston Hospital                          Howell           Level IV              1 9/29/28
+Trinity Health Livonia Hospital                             Livonia          Level II             2S 11/19/28
+Trinity Health Muskegon Hospital                            Muskegon         Level II              6    3/6/28
+Trinity Health Oakland Hospital                             Pontiac          Level II             2N 12/6/28
+Trinity Health Shelby Hospital                              Shelby           Level IV              6    7/9/27
+University of Michigan Health - Michigan Medicine           Ann Arbor        Level I              2S 9/16/27
+University of Michigan Health - Sparrow                     Lansing          Level I               1 4/26/27
+University of Michigan Health - Sparrow Carson              Carson           Level IV              6    6/4/29
+University of Michigan Health - Sparrow Clinton             St. Johns        Level IV              1    6/7/28
+University of Michigan Health - Sparrow Eaton               Charlotte        Level IV              1 11/13/26
+University of Michigan Health - Sparrow Ionia               Ionia            Level IV              6 8/28/27
+University of Michigan Health - West                        Wyoming          Level II              6 5/31/27
+UP Health System – Marquette                                Marquette        Level II              8 2/10/29
+UP Health System – Portage                                  Hancock          Level III             8    6/6/29
+

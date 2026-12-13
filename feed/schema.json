@@ -1,0 +1,311 @@
+{
+ "airmed.json": {
+  "fields": {
+   "agencyOnly": [
+    "bool"
+   ],
+   "baseApprox": [
+    "bool"
+   ],
+   "bases": [
+    "list"
+   ],
+   "id": [
+    "str"
+   ],
+   "numberClass": [
+    "str"
+   ],
+   "numberType": [
+    "str"
+   ],
+   "operator": [
+    "str"
+   ],
+   "phone": [
+    "str"
+   ],
+   "phoneDisplay": [
+    "str"
+   ],
+   "program": [
+    "str"
+   ],
+   "requestNote": [
+    "str"
+   ],
+   "sourceURL": [
+    "str"
+   ],
+   "sourceURLs": [
+    "list"
+   ],
+   "specialty": [
+    "bool"
+   ],
+   "states": [
+    "list"
+   ],
+   "unresolved": [
+    "list"
+   ],
+   "verified": [
+    "str"
+   ]
+  },
+  "required": [
+   "agencyOnly",
+   "baseApprox",
+   "bases",
+   "id",
+   "numberClass",
+   "numberType",
+   "operator",
+   "phone",
+   "phoneDisplay",
+   "program",
+   "requestNote",
+   "sourceURL",
+   "sourceURLs",
+   "specialty",
+   "states",
+   "unresolved",
+   "verified"
+  ],
+  "row_count": 138,
+  "top_level_keys": [
+   "count",
+   "dataDate",
+   "generated",
+   "geocoding",
+   "notice",
+   "v"
+  ],
+  "v": 1
+ },
+ "er_entrances.json": {
+  "entry_len": 3,
+  "row_count": 180,
+  "top_level_keys": [
+   "snapshot",
+   "v",
+   "w"
+  ],
+  "v": 1
+ },
+ "heliports.json": {
+  "fields": {
+   "c": [
+    "str"
+   ],
+   "el": [
+    "float",
+    "int"
+   ],
+   "id": [
+    "str"
+   ],
+   "la": [
+    "float",
+    "int"
+   ],
+   "len": [
+    "float",
+    "int"
+   ],
+   "lo": [
+    "float",
+    "int"
+   ],
+   "lt": [
+    "null",
+    "str"
+   ],
+   "n": [
+    "str"
+   ],
+   "ow": [
+    "str"
+   ],
+   "pad": [
+    "str"
+   ],
+   "rf": [
+    "bool",
+    "null"
+   ],
+   "s": [
+    "str"
+   ],
+   "sf": [
+    "str"
+   ],
+   "u": [
+    "str"
+   ],
+   "wid": [
+    "float",
+    "int"
+   ]
+  },
+  "required": [
+   "c",
+   "el",
+   "id",
+   "la",
+   "len",
+   "lo",
+   "lt",
+   "n",
+   "ow",
+   "pad",
+   "rf",
+   "s",
+   "sf",
+   "u",
+   "wid"
+  ],
+  "row_count": 5695,
+  "top_level_keys": [
+   "v"
+  ],
+  "v": 1
+ },
+ "hospitals.json": {
+  "fields": {
+   "a": [
+    "str"
+   ],
+   "add": [
+    "str"
+   ],
+   "b": [
+    "float",
+    "int"
+   ],
+   "c": [
+    "str"
+   ],
+   "ccn": [
+    "str"
+   ],
+   "co": [
+    "str"
+   ],
+   "cp": [
+    "str"
+   ],
+   "er": [
+    "bool"
+   ],
+   "ere": [
+    "list"
+   ],
+   "faa": [
+    "str"
+   ],
+   "faad": [
+    "float",
+    "int"
+   ],
+   "hp": [
+    "bool"
+   ],
+   "id": [
+    "str"
+   ],
+   "la": [
+    "float",
+    "int"
+   ],
+   "lo": [
+    "float",
+    "int"
+   ],
+   "n": [
+    "str"
+   ],
+   "o": [
+    "str"
+   ],
+   "p": [
+    "str"
+   ],
+   "s": [
+    "str"
+   ],
+   "sd": [
+    "str"
+   ],
+   "sk": [
+    "float",
+    "int"
+   ],
+   "skc": [
+    "str"
+   ],
+   "skn": [
+    "str"
+   ],
+   "skp": [
+    "str"
+   ],
+   "sky": [
+    "float",
+    "int"
+   ],
+   "src": [
+    "str"
+   ],
+   "t": [
+    "str"
+   ],
+   "tl": [
+    "float",
+    "int"
+   ],
+   "tla": [
+    "bool"
+   ],
+   "tp": [
+    "float",
+    "int"
+   ],
+   "tr": [
+    "str"
+   ],
+   "ts": [
+    "str"
+   ],
+   "tu": [
+    "bool"
+   ],
+   "tx": [
+    "str"
+   ],
+   "w": [
+    "str"
+   ],
+   "z": [
+    "str"
+   ]
+  },
+  "required": [
+   "a",
+   "c",
+   "id",
+   "la",
+   "lo",
+   "n",
+   "s",
+   "sd",
+   "src",
+   "z"
+  ],
+  "row_count": 6169,
+  "top_level_keys": [
+   "v"
+  ],
+  "v": 1
+ }
+}
