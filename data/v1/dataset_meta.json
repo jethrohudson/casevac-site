@@ -1,6 +1,6 @@
 {
- "built": "2026-12-14",
- "retrieved": "2026-12-14",
+ "built": "2026-12-15",
+ "retrieved": "2026-12-15",
  "sources": {
   "hifld": {
    "name": "HIFLD Open Hospitals (archived; HIFLD Open was deactivated 2025-08-26)",
@@ -24,20 +24,20 @@
   },
   "osm": {
    "name": "OpenStreetMap via Overpass API (emergency=emergency_ward_entrance)",
-   "snapshot": "2026-12-14",
+   "snapshot": "2026-12-15",
    "license": "ODbL 1.0, (c) OpenStreetMap contributors"
   },
   "stroke": {
    "name": "CDC Atlas of Heart Disease and Stroke: stroke centers by certification (TJC, DNV, HFAP/ACHC, state)",
    "url": "https://onemap.cdc.gov/onemapservices/rest/services/NCCDPHP/CDC_hospitals/MapServer",
    "dataAsOf": "2022",
-   "snapshot": "2026-12-14",
+   "snapshot": "2026-12-15",
    "license": "U.S. Government work (CDC), public"
   },
   "trauma": {
    "name": "Trauma levels: official state designation lists (AL, AR, AZ, CA, FL, IA, ID, IL, KS, MI, MN, MO, NE, NY, OR, TX, UT, WA, WI) and ACS verified trauma centers (national)",
-   "dataAsOf": "2026-12-14",
-   "snapshot": "2026-12-14",
+   "dataAsOf": "2026-12-15",
+   "snapshot": "2026-12-15",
    "url": "https://www.facs.org/search/trauma-centers",
    "license": "Public lists of state health departments and the American College of Surgeons; facts only",
    "states": [
@@ -65,9 +65,9 @@
     "acs": {
      "name": "American College of Surgeons, verified trauma centers (Trauma VRC), national",
      "url": "https://www.facs.org/search/trauma-centers",
-     "retrieved": "2026-12-14",
-     "asOf": "2026-12-14",
-     "asOfNote": "content change detected by the hourly feed on 2026-12-14; this source publishes no list-level as-of date"
+     "retrieved": "2026-12-15",
+     "asOf": "2026-12-15",
+     "asOfNote": "content change detected by the hourly feed on 2026-12-15; this source publishes no list-level as-of date"
     },
     "tx": {
      "name": "Texas DSHS designated trauma facilities",
@@ -210,7 +210,7 @@
   "total": 6167,
   "level_any": 1707,
   "level_general": 1649,
-  "level_peds": 169,
+  "level_peds": 170,
   "level_I_II_general": 549,
   "cms_matched": 4744,
   "er_yes": 4681,

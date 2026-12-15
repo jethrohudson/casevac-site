@@ -1,6 +1,6 @@
 {
- "version": 2,
- "generated_at": "2026-12-14T08:02:50Z",
+ "version": 3,
+ "generated_at": "2026-12-15T05:19:49Z",
  "sources": {
   "hifld_hospitals": {
    "as_of": "2024-05-14",
@@ -15,7 +15,7 @@
    "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/"
   },
   "osm_er_entrances": {
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-15",
    "url": "https://www.openstreetmap.org (via Overpass API)"
   },
   "cdc_stroke_centers": {
@@ -23,7 +23,7 @@
    "url": "https://onemap.cdc.gov/onemapservices/rest/services/NCCDPHP/CDC_hospitals/MapServer"
   },
   "trauma_levels": {
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-15",
    "url": "https://www.facs.org/search/trauma-centers"
   },
   "er_entrances": {
@@ -38,8 +38,8 @@
  "files": [
   {
    "name": "hospitals.json",
-   "sha256": "78d98f5ee301848ccb72ecf4afe787cba9a149c485f15ffd14c615aaf7954016",
-   "bytes": 2945150
+   "sha256": "a21c734cea084ba61c67af557dec321e82eb834f3e6f0fd7298234ae91db1dcd",
+   "bytes": 2945157
   },
   {
    "name": "heliports.json",
@@ -58,7 +58,7 @@
   },
   {
    "name": "dataset_meta.json",
-   "sha256": "d985bb6efd115a96c23358ae893e08d31599e234f4f0f7a94338d721a369a8d3",
+   "sha256": "947ea55ae7774405beff0a219d2277d19048870611e721498525591589001e38",
    "bytes": 10089
   }
  ]

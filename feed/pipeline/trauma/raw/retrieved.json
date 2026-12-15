@@ -1,8 +1,8 @@
 {
  "acs": {
-  "retrieved": "2026-12-14",
-  "asOf": "2026-12-14",
-  "asOfNote": "content change detected by the hourly feed on 2026-12-14; this source publishes no list-level as-of date"
+  "retrieved": "2026-12-15",
+  "asOf": "2026-12-15",
+  "asOfNote": "content change detected by the hourly feed on 2026-12-15; this source publishes no list-level as-of date"
  },
  "tx": {
   "retrieved": "2026-12-05",
