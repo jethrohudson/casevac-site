@@ -1,6 +1,6 @@
 {
- "version": 4,
- "generated_at": "2026-12-16T02:28:29Z",
+ "version": 5,
+ "generated_at": "2026-12-16T22:41:34Z",
  "sources": {
   "hifld_hospitals": {
    "as_of": "2024-05-14",
@@ -38,7 +38,7 @@
  "files": [
   {
    "name": "hospitals.json",
-   "sha256": "733979606383882ec722d3d3f907ec841e7cef4e1b58de581e595cb1865ebd82",
+   "sha256": "1ffa9c65f99a5b1cf3ee6505936ec03f8c5a87072ea05fa8df6f479b6ca5c70b",
    "bytes": 2945157
   },
   {
