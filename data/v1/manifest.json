@@ -1,6 +1,6 @@
 {
- "version": 6,
- "generated_at": "2026-12-17T03:20:14Z",
+ "version": 7,
+ "generated_at": "2026-12-17T11:04:37Z",
  "sources": {
   "hifld_hospitals": {
    "as_of": "2024-05-14",
@@ -38,8 +38,8 @@
  "files": [
   {
    "name": "hospitals.json",
-   "sha256": "663f11b1124f88cae2b643cb7f54b69f7b89d6f42424e014d564564e172e3db4",
-   "bytes": 2945157
+   "sha256": "8d182cf19800d9516a05e9d84937c63032a37b3e4a86f628c6773b1db214f08c",
+   "bytes": 2945199
   },
   {
    "name": "heliports.json",
@@ -58,7 +58,7 @@
   },
   {
    "name": "dataset_meta.json",
-   "sha256": "32e5e1a5392ab6fd74c5d3fdea2ba52824e81d3dd3bb74a264e022d0c5ecb29c",
+   "sha256": "54fe80e6544b4b76bc3953598087e56ecf6f61770c833e1a348dabc10b8d5c75",
    "bytes": 10089
   }
  ]
