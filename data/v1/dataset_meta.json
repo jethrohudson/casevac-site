@@ -24,7 +24,7 @@
   },
   "osm": {
    "name": "OpenStreetMap via Overpass API (emergency=emergency_ward_entrance)",
-   "snapshot": "2026-12-17",
+   "snapshot": "2026-07-28",
    "license": "ODbL 1.0, (c) OpenStreetMap contributors"
   },
   "stroke": {
@@ -217,7 +217,7 @@
   "er_unknown": 1413,
   "hifld_helipad_flag_Y": 4023,
   "faa_heliport_matched": 3266,
-  "osm_er_entrance": 365,
+  "osm_er_entrance": 327,
   "beds": 5811,
   "phone": 6074,
   "website": 3323,
