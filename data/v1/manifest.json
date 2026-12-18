@@ -1,6 +1,6 @@
 {
- "version": 8,
- "generated_at": "2026-12-17T21:27:06Z",
+ "version": 9,
+ "generated_at": "2026-12-18T01:33:21Z",
  "sources": {
   "hifld_hospitals": {
    "as_of": "2024-05-14",
@@ -15,7 +15,7 @@
    "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/"
   },
   "osm_er_entrances": {
-   "as_of": "2026-07-28",
+   "as_of": "2026-12-18",
    "url": "https://www.openstreetmap.org (via Overpass API)"
   },
   "cdc_stroke_centers": {
@@ -38,8 +38,8 @@
  "files": [
   {
    "name": "hospitals.json",
-   "sha256": "703717571edd69e4a9fec4ba33c456b20a0500ec1cc46a51856eb24c6011a7eb",
-   "bytes": 2943645
+   "sha256": "30102297d682249a129370bfbff8a21bfad1897ec3c412bcdfbb6be57f45aca7",
+   "bytes": 2945198
   },
   {
    "name": "heliports.json",
@@ -58,7 +58,7 @@
   },
   {
    "name": "dataset_meta.json",
-   "sha256": "b2fe190bb2a1723e83944a764f3cb9aaa51a8c5c23b4627538156a10721a1fda",
+   "sha256": "d9c0587484c2a9a514ce21a8553db2ba45bc61bcbb8079d6aa957a95feffc19c",
    "bytes": 10089
   }
  ]

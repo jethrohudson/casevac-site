@@ -1,6 +1,6 @@
 {
- "built": "2026-12-17",
- "retrieved": "2026-12-17",
+ "built": "2026-12-18",
+ "retrieved": "2026-12-18",
  "sources": {
   "hifld": {
    "name": "HIFLD Open Hospitals (archived; HIFLD Open was deactivated 2025-08-26)",
@@ -24,14 +24,14 @@
   },
   "osm": {
    "name": "OpenStreetMap via Overpass API (emergency=emergency_ward_entrance)",
-   "snapshot": "2026-07-28",
+   "snapshot": "2026-12-18",
    "license": "ODbL 1.0, (c) OpenStreetMap contributors"
   },
   "stroke": {
    "name": "CDC Atlas of Heart Disease and Stroke: stroke centers by certification (TJC, DNV, HFAP/ACHC, state)",
    "url": "https://onemap.cdc.gov/onemapservices/rest/services/NCCDPHP/CDC_hospitals/MapServer",
    "dataAsOf": "2022",
-   "snapshot": "2026-12-17",
+   "snapshot": "2026-12-18",
    "license": "U.S. Government work (CDC), public"
   },
   "trauma": {
@@ -217,7 +217,7 @@
   "er_unknown": 1413,
   "hifld_helipad_flag_Y": 4023,
   "faa_heliport_matched": 3266,
-  "osm_er_entrance": 327,
+  "osm_er_entrance": 365,
   "beds": 5811,
   "phone": 6074,
   "website": 3323,
