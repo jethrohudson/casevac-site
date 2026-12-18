@@ -36,8 +36,8 @@
   },
   "trauma": {
    "name": "Trauma levels: official state designation lists (AL, AR, AZ, CA, FL, IA, ID, IL, KS, MI, MN, MO, NE, NY, OR, TX, UT, WA, WI) and ACS verified trauma centers (national)",
-   "dataAsOf": "2026-12-17",
-   "snapshot": "2026-12-17",
+   "dataAsOf": "2026-12-18",
+   "snapshot": "2026-12-18",
    "url": "https://www.facs.org/search/trauma-centers",
    "license": "Public lists of state health departments and the American College of Surgeons; facts only",
    "states": [
@@ -65,9 +65,9 @@
     "acs": {
      "name": "American College of Surgeons, verified trauma centers (Trauma VRC), national",
      "url": "https://www.facs.org/search/trauma-centers",
-     "retrieved": "2026-12-17",
-     "asOf": "2026-12-17",
-     "asOfNote": "content change detected by the hourly feed on 2026-12-17; this source publishes no list-level as-of date"
+     "retrieved": "2026-12-18",
+     "asOf": "2026-12-18",
+     "asOfNote": "content change detected by the hourly feed on 2026-12-18; this source publishes no list-level as-of date"
     },
     "tx": {
      "name": "Texas DSHS designated trauma facilities",

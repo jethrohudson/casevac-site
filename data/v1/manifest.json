@@ -1,6 +1,6 @@
 {
- "version": 9,
- "generated_at": "2026-12-18T01:33:21Z",
+ "version": 10,
+ "generated_at": "2026-12-18T08:26:25Z",
  "sources": {
   "hifld_hospitals": {
    "as_of": "2024-05-14",
@@ -23,7 +23,7 @@
    "url": "https://onemap.cdc.gov/onemapservices/rest/services/NCCDPHP/CDC_hospitals/MapServer"
   },
   "trauma_levels": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "url": "https://www.facs.org/search/trauma-centers"
   },
   "er_entrances": {
@@ -38,7 +38,7 @@
  "files": [
   {
    "name": "hospitals.json",
-   "sha256": "30102297d682249a129370bfbff8a21bfad1897ec3c412bcdfbb6be57f45aca7",
+   "sha256": "9b0b369fc07301e62a0508deb94aa70b966545fa647a9aca5ef4c4faf5a19e59",
    "bytes": 2945198
   },
   {
@@ -58,7 +58,7 @@
   },
   {
    "name": "dataset_meta.json",
-   "sha256": "d9c0587484c2a9a514ce21a8553db2ba45bc61bcbb8079d6aa957a95feffc19c",
+   "sha256": "96333dcc2fe871415fb662b7452b52143f23c93d5f0fd96c610f6499782aab03",
    "bytes": 10089
   }
  ]
