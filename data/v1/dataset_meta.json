@@ -1,6 +1,6 @@
 {
- "built": "2026-12-18",
- "retrieved": "2026-12-18",
+ "built": "2026-12-19",
+ "retrieved": "2026-12-19",
  "sources": {
   "hifld": {
    "name": "HIFLD Open Hospitals (archived; HIFLD Open was deactivated 2025-08-26)",
@@ -24,20 +24,20 @@
   },
   "osm": {
    "name": "OpenStreetMap via Overpass API (emergency=emergency_ward_entrance)",
-   "snapshot": "2026-12-18",
+   "snapshot": "2026-12-19",
    "license": "ODbL 1.0, (c) OpenStreetMap contributors"
   },
   "stroke": {
    "name": "CDC Atlas of Heart Disease and Stroke: stroke centers by certification (TJC, DNV, HFAP/ACHC, state)",
    "url": "https://onemap.cdc.gov/onemapservices/rest/services/NCCDPHP/CDC_hospitals/MapServer",
    "dataAsOf": "2022",
-   "snapshot": "2026-12-18",
+   "snapshot": "2026-12-19",
    "license": "U.S. Government work (CDC), public"
   },
   "trauma": {
    "name": "Trauma levels: official state designation lists (AL, AR, AZ, CA, FL, IA, ID, IL, KS, MI, MN, MO, NE, NY, OR, TX, UT, WA, WI) and ACS verified trauma centers (national)",
-   "dataAsOf": "2026-12-18",
-   "snapshot": "2026-12-18",
+   "dataAsOf": "2026-12-19",
+   "snapshot": "2026-12-19",
    "url": "https://www.facs.org/search/trauma-centers",
    "license": "Public lists of state health departments and the American College of Surgeons; facts only",
    "states": [
@@ -65,9 +65,9 @@
     "acs": {
      "name": "American College of Surgeons, verified trauma centers (Trauma VRC), national",
      "url": "https://www.facs.org/search/trauma-centers",
-     "retrieved": "2026-12-18",
-     "asOf": "2026-12-18",
-     "asOfNote": "content change detected by the hourly feed on 2026-12-18; this source publishes no list-level as-of date"
+     "retrieved": "2026-12-19",
+     "asOf": "2026-12-19",
+     "asOfNote": "content change detected by the hourly feed on 2026-12-19; this source publishes no list-level as-of date"
     },
     "tx": {
      "name": "Texas DSHS designated trauma facilities",
